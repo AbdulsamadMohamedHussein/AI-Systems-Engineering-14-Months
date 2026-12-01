@@ -520,23 +520,25 @@ These principles will guide the entire 14-month programme.
 9. Maintain clean and organised code.
 10. Prioritise engineering ability over superficial progress.
 
+
 # 12. GITHUB ANALYTICS AND CONTRIBUTION STREAK
 
 <div align="center">
 
 ### GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbdulsamadMohamedHussein&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
 
-### Most Used Languages
+### Most Used Programming Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulsamadMohamedHussein&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 ### Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=AbdulsamadMohamedHussein&theme=tokyonight&hide_border=true)
 
 </div>
+
 
 These cards display information provided by external GitHub statistics services. Their availability and visibility depend on the services and repository/profile settings.
 
