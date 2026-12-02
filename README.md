@@ -1,177 +1,126 @@
-# AI SYSTEMS ENGINEERING
-## 14-Month Professional Learning and Engineering Programme
-
-![Programme](https://img.shields.io/badge/Programme-14%20Months-blue?style=for-the-badge) ![Focus](https://img.shields.io/badge/Focus-AI%20Engineering-purple?style=for-the-badge)
-
-## 1. Programme Objective
-Develop the theoretical knowledge and practical engineering skills to design, build, integrate, test, deploy and maintain complete AI-powered systems.
-
-## 2. Our Learning Roadmap
-| Months | Stage | Main Learning Outcomes |
-|---|---|---|
-| 01-02 | Programming foundations | Python, OOP, Git, APIs and Linux |
-| 03-04 | Mathematics and data | Linear algebra, statistics, NumPy, Pandas and SQL |
-| 05-06 | Machine learning | Algorithms, feature engineering and evaluation |
-| 07-08 | Deep learning | Neural networks, PyTorch and transformers |
-| 09-10 | LLM and RAG | LLM APIs, embeddings and vector databases |
-| 11-12 | AI agents and systems | Tool calling, agents, FastAPI and databases |
-| 13-14 | Production and capstone | Deployment, MLOps and final AI system |
-
-## 3. Our Learning Method
-1. Learn the theory.
-2. Record explanations in Markdown.
-3. Keep formal learning material in Word and PDF.
-4. Write code in the appropriate programming language.
-5. Complete independent exercises.
-6. Build practical projects.
-7. Test, debug and document results.
-8. Complete assessments.
-9. Record earned certificates.
-10. Review progress.
-
-## 4. Documentation Standards
-| Material | Format |
-|---|---|
-| Python programming | .py |
-| Interactive experiments | .ipynb |
-| Theory and personal notes | .md |
-| Formal notes | .docx and .pdf |
-| Database exercises | .sql |
-| Datasets | .csv and .json |
-| Certificates | PDF or official credential links |
-
-## 5. Daily Study Routine
-- 40 minutes: Conceptual learning.
-- 35 minutes: Guided examples.
-- 45 minutes: Independent coding.
-- 30 minutes: Project development.
-- 10 minutes: GitHub documentation.
-- 10 minutes: Review.
-
-Target: 2-3 focused hours per day, six days per week.
-
-## 6. Project Development
-Build practical applications throughout the programme, including Python applications, data pipelines, machine learning models, image classifiers, RAG assistants, AI agents and production AI systems.
-
-## 7. Progress Documentation
-Record daily learning, weekly reviews, monthly achievements, practical evidence and certificates.
-
-## 8. Certification Strategy
-Prioritise credible free learning pathways from Kaggle, freeCodeCamp, Hugging Face, IBM, Microsoft and NVIDIA. Record only certificates actually earned.
-
-## 9. Engineering Principles
-- Understand before memorising.
-- Write and test code independently.
-- Build real applications.
-- Document decisions and mistakes.
-- Protect credentials and private data.
-- Prioritise reliable and maintainable systems.
-
-## 10. Final Goal
-Independently design, develop, integrate, test, deploy and document a complete AI-powered system.
-
-**Duration:** 14 months
-**Daily study target:** 2-3 hours
-**Primary workspace:** Visual Studio Code
-**Documentation:** Every learning day
+ <div align="center">
 
 # 🚀 AI SYSTEMS ENGINEERING
-## A 14-Month Professional Learning, Development & Engineering Journey
 
-<div align="center">
+### A 14-Month Professional Learning, Development & Engineering Programme
 
-![Programme](https://img.shields.io/badge/PROGRAMME-14%20MONTHS-2563EB?style=for-the-badge)
-![Focus](https://img.shields.io/badge/FOCUS-AI%20ENGINEERING-8B5CF6?style=for-the-badge)
-![Language](https://img.shields.io/badge/PRIMARY%20LANGUAGE-PYTHON-FFD43B?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-IN%20PROGRESS-22C55E?style=for-the-badge)
+![Programme](https://img.shields.io/badge/Programme-14%20Months-2563EB?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-AI%20Engineering-8B5CF6?style=for-the-badge)
+![Python](https://img.shields.io/badge/Primary%20Language-Python-3776AB?style=for-the-badge&logo=python)
+![Status](https://img.shields.io/badge/Status-In%20Progress-16A34A?style=for-the-badge)
 
-**Learning to design, develop, integrate, test, deploy and maintain intelligent software systems.**
+**LEARN · BUILD · EXPERIMENT · TEST · DOCUMENT · IMPROVE**
 
-**Learn · Build · Experiment · Test · Document · Improve**
+*Developing the ability to design, build, integrate, evaluate, deploy and maintain complete AI-powered systems.*
 
-[Programme Roadmap](#-the-14-month-roadmap) · [Technologies](#-technology-stack) · [Projects](#-engineering-project-portfolio) · [Daily Progress](#-daily-learning-and-documentation) · [Certificates](#-certification-strategy)
+[Roadmap](#-the-14-month-roadmap) | [Projects](#-engineering-project-portfolio) | [Daily Learning](#-daily-learning-and-documentation) | [Certificates](#-certification-strategy) | [GitHub Analytics](#-github-analytics)
 
 </div>
 
 ---
 
-# 1. ABOUT THIS PROJECT
+# 1. ABOUT THIS PROGRAMME
 
 Welcome to my **14-Month AI Systems Engineering Programme**.
 
-This repository documents a structured, intensive and practical learning journey designed to develop professional knowledge and engineering capabilities across programming, mathematics, data science, machine learning, deep learning, large language models, Retrieval-Augmented Generation (RAG), AI agents and production AI systems.
+This repository documents a structured and practical learning journey designed to develop professional engineering capabilities across:
 
-The objective is not simply to learn how to use artificial intelligence tools.
+- Python programming.
+- Software engineering.
+- Mathematics for artificial intelligence.
+- Data engineering and analytics.
+- Machine learning.
+- Deep learning.
+- Neural networks and transformers.
+- Large Language Models (LLMs).
+- Retrieval-Augmented Generation (RAG).
+- AI agents and automation.
+- Production AI engineering.
+- MLOps and deployment.
 
-The objective is to understand how intelligent systems are designed, how their individual components communicate, how data moves through applications, how models are integrated into software, and how complete AI-powered applications are developed and deployed.
+The objective is not simply to learn how to use existing AI tools.
 
-This repository serves as:
+The objective is to understand how intelligent systems are designed, how their components communicate, how data moves through applications, how models are integrated into software, and how complete AI-powered applications are developed, tested and deployed.
 
-- A structured learning environment.
-- A technical knowledge base.
-- A daily engineering journal.
-- A practical coding laboratory.
-- A project development workspace.
-- A certification record.
-- A long-term professional portfolio.
+This repository will serve as:
 
-Every important learning activity will be documented with practical evidence.
+1. A structured learning environment.
+2. A technical knowledge base.
+3. A daily engineering journal.
+4. A practical coding laboratory.
+5. A project development workspace.
+6. A certification archive.
+7. A professional engineering portfolio.
+
+**Every important learning activity will be documented with practical evidence.**
 
 # 2. THE VISION
 
-My ultimate goal is to develop the ability to independently engineer complete AI-powered applications.
+My ultimate goal is to become capable of independently engineering complete AI-powered applications.
 
-I want to understand the entire development process, from writing the first line of Python to deploying a reliable AI application that users can interact with.
+I want to understand the entire development process, from writing the first line of Python to deploying an intelligent application that users can interact with.
 
-This involves mastering several interconnected disciplines:
+This requires mastering several interconnected disciplines:
 
 1. Programming and computational thinking.
-2. Mathematical foundations of artificial intelligence.
+2. Mathematical foundations of AI.
 3. Data processing and engineering.
 4. Machine learning.
-5. Deep learning and neural networks.
-6. Large language model engineering.
+5. Deep learning.
+6. Large Language Models.
 7. Retrieval-Augmented Generation.
 8. AI agents and autonomous workflows.
-9. Backend and API development.
+9. Backend development and APIs.
 10. Production AI engineering and MLOps.
 
 **The central objective is to become an engineer who can build intelligent systems, not simply operate existing AI tools.**
 
 # 3. HOW AI SYSTEMS ENGINEERING WORKS
 
-An intelligent application is made up of multiple interconnected components.
+An intelligent application consists of several interconnected components.
 
-For example, consider an AI-powered research assistant.
+Consider an AI-powered research assistant.
 
-A user submits a question. The application receives the request, processes the information, retrieves relevant documents, communicates with an AI model, generates an answer and returns the result.
+A user submits a question. The application receives the request, validates the input, processes information, retrieves relevant documents, communicates with an AI model, generates a response and returns the result.
 
-The following diagram illustrates the engineering architecture we aim to understand.
+The following diagram illustrates the architecture we aim to understand.
 
 ```mermaid
 flowchart TD
     A[User Interface] --> B[Python Backend]
     B --> C[Input Validation]
-    C --> D[Data Processing]
-    D --> E[AI Model / LLM]
-    E --> F[Retrieval and Reasoning]
-    F --> G[Database / Vector Database]
-    G --> H[Response Generation]
-    H --> I[User Response]
-    B --> J[External APIs]
-    B --> K[Monitoring and Logging]
-    K --> L[System Evaluation]
+    C --> D[Application Logic]
+    D --> E[Data Processing]
+    E --> F[AI Model / LLM]
+    F --> G[Retrieval and Reasoning]
+    G --> H[Database / Vector Database]
+    H --> I[Response Generation]
+    I --> J[User Response]
+    B --> K[External APIs]
+    B --> L[Monitoring and Logging]
+    L --> M[System Evaluation]
 ```
 
-Throughout this programme, I will learn to build and connect these components rather than treating them as isolated technologies.
+Throughout this programme, I will learn to build and connect these components rather than treating technologies as isolated subjects.
 
 # 4. THE 14-MONTH ROADMAP
 
 The programme is divided into eight major learning stages.
 
+| Months | Stage | Main Learning Outcomes |
+|---|---|---|
+| 01–02 | Programming Foundations | Python, OOP, Git, APIs, Linux and software engineering |
+| 03–04 | Mathematics and Data | Linear algebra, statistics, NumPy, Pandas and SQL |
+| 05–06 | Machine Learning | Algorithms, feature engineering and evaluation |
+| 07–08 | Deep Learning | Neural networks, PyTorch and transformers |
+| 09–10 | LLM and RAG | LLM APIs, embeddings and vector databases |
+| 11–12 | AI Agents | Tool calling, agents and workflow automation |
+| 13 | Production AI | Deployment, Docker, testing and MLOps |
+| 14 | Final Capstone | Complete AI-powered engineering system |
+
 ## STAGE 01 — PROGRAMMING FOUNDATIONS
 
-**Month 01–02**
+**Months 01–02**
 
 Primary language: Python.
 
@@ -185,16 +134,16 @@ Topics:
 - Loops and iteration.
 - Functions and reusable code.
 - Object-oriented programming.
+- Classes and objects.
 - Modules and packages.
 - File handling.
 - Exception handling.
-- Debugging.
+- Debugging and testing.
 - Advanced Python.
 - APIs and HTTP.
 - SQL fundamentals.
 - Git and GitHub.
-- Software testing.
-- Project architecture.
+- Linux fundamentals.
 - Asynchronous programming.
 
 **Expected outcome:** Independently develop Python applications, structure code professionally, manipulate data and work with APIs and databases.
@@ -248,11 +197,11 @@ Topics:
 - Hyperparameter optimisation.
 - Model selection.
 - Overfitting and underfitting.
-- Explainability fundamentals.
+- Model explainability fundamentals.
 
 Main technology: Scikit-learn.
 
-**Expected outcome:** Develop, train, evaluate and compare machine learning models.
+**Expected outcome:** Develop, train, evaluate and compare machine-learning models.
 
 ## STAGE 04 — DEEP LEARNING
 
@@ -277,7 +226,7 @@ Topics:
 
 Main technology: PyTorch.
 
-**Expected outcome:** Understand neural network architectures and implement deep learning models.
+**Expected outcome:** Understand neural-network architectures and implement deep-learning models.
 
 ## STAGE 05 — LARGE LANGUAGE MODELS AND RAG
 
@@ -285,7 +234,7 @@ Main technology: PyTorch.
 
 Topics:
 
-- Large language model fundamentals.
+- Large Language Model fundamentals.
 - Tokenisation.
 - Prompt engineering.
 - LLM APIs.
@@ -351,18 +300,16 @@ Topics:
 - Performance optimisation.
 - MLOps fundamentals.
 
-**Expected outcome:** Prepare AI applications for deployment and maintainability.
+**Expected outcome:** Prepare AI applications for deployment, reliability and maintainability.
 
 ## STAGE 08 — FINAL CAPSTONE
 
 **Month 14**
 
-The final stage integrates the knowledge acquired throughout the programme.
-
 Activities:
 
-- Define an engineering problem.
-- Design the system architecture.
+- Define a real engineering problem.
+- Design system architecture.
 - Develop the backend.
 - Integrate AI models.
 - Connect databases.
@@ -378,15 +325,32 @@ Activities:
 
 ---
 
-# 5. TECHNOLOGY STACK
+# 5. HOW WE WILL LEARN
 
-The following technologies form the core learning ecosystem.
+Every topic will follow a structured learning cycle.
+
+1. Learn the theory.
+2. Understand the concepts.
+3. Study detailed examples.
+4. Write code independently.
+5. Complete practical exercises.
+6. Build small applications.
+7. Test and debug implementations.
+8. Document results and challenges.
+9. Complete knowledge assessments.
+10. Review and improve.
+
+The objective is to understand what we are building, why we are building it and how it works.
+
+# 6. TECHNOLOGY STACK
+
+These are the main technologies we intend to study throughout the programme.
 
 ## Programming
 
 | Technology | Purpose |
 |---|---|
-| Python | Primary development language |
+| Python | Primary programming language |
 | SQL | Database querying |
 | JavaScript | Frontend integration fundamentals |
 | Git | Version control |
@@ -401,7 +365,7 @@ The following technologies form the core learning ecosystem.
 | Pandas | Data analysis |
 | Matplotlib | Data visualisation |
 | Seaborn | Statistical visualisation |
-| PostgreSQL | Relational database |
+| PostgreSQL | Relational databases |
 
 ## Machine Learning and Deep Learning
 
@@ -431,28 +395,36 @@ The following technologies form the core learning ecosystem.
 | GitHub Actions | CI/CD automation |
 | MLOps tools | Model lifecycle management |
 
-Technologies will be introduced progressively according to the roadmap. The list represents the intended learning ecosystem, not a claim that every tool has already been mastered.
+Technologies will be introduced progressively according to the roadmap.
 
-# 6. ENGINEERING PROJECT PORTFOLIO
+# 7. ENGINEERING PROJECT PORTFOLIO
 
 Practical projects will be the foundation of this programme.
 
-The objective is to apply theoretical knowledge to real software engineering problems.
-
 | Project | Description | Main Skills |
 |---|---|---|
-| 01. Student Management System | Build a Python-based management application | Python, OOP, files |
+| 01. Student Management System | Python management application | Python, OOP, files |
 | 02. Data Analysis Application | Analyse and visualise datasets | NumPy, Pandas, SQL |
-| 03. Machine Learning Application | Develop a predictive model | Scikit-learn |
-| 04. Deep Learning Application | Train a neural network | PyTorch |
-| 05. AI Chatbot | Develop an LLM-powered assistant | Python, APIs |
-| 06. RAG Research Assistant | Build a document question-answering system | Embeddings, retrieval |
-| 07. AI Agent | Create a tool-using intelligent agent | Agent workflows |
-| 08. Production AI Application | Integrate and deploy a complete system | FastAPI, Docker, MLOps |
+| 03. Machine Learning Application | Predictive modelling | Scikit-learn |
+| 04. Deep Learning Application | Neural network development | PyTorch |
+| 05. AI Chatbot | LLM-powered assistant | Python, APIs |
+| 06. RAG Research Assistant | Document question-answering system | Embeddings, retrieval |
+| 07. AI Agent | Tool-using intelligent agent | Agent workflows |
+| 08. Production AI Application | Complete deployed system | FastAPI, Docker, MLOps |
 
-Each project will have its own documentation, source code, testing evidence and development history.
+Every project should include:
 
-# 7. DAILY LEARNING AND DOCUMENTATION
+- Project overview.
+- Problem statement.
+- Requirements.
+- System architecture.
+- Source code.
+- Installation instructions.
+- Testing and results.
+- Challenges and solutions.
+- Future improvements.
+
+# 8. DAILY LEARNING AND DOCUMENTATION
 
 One of the most important principles of this programme is consistent documentation.
 
@@ -472,77 +444,77 @@ The daily learning record will include:
 - Knowledge assessment.
 - Tomorrow's objectives.
 
-## Daily study routine
+## Daily Study Routine
 
-| Activity | Target Duration |
+| Activity | Duration |
 |---|---:|
-| Theoretical learning | 40 minutes |
-| Guided code examples | 35 minutes |
-| Independent exercises | 45 minutes |
+| Conceptual learning | 40 minutes |
+| Guided examples | 35 minutes |
+| Independent coding | 45 minutes |
 | Project development | 30 minutes |
-| Documentation | 10 minutes |
+| GitHub documentation | 10 minutes |
 | Review | 10 minutes |
 
 **Daily target:** 2–3 focused hours.
 
 **Weekly target:** Six study days.
 
-The schedule is a target rather than a requirement to rush through difficult concepts.
+## Daily Learning Log Template
 
-# 8. GITHUB PROGRESS TRACKING
+```markdown
+# Daily Learning Log — Day XXX
 
-GitHub will serve as the permanent record of my engineering development.
+Date:
+Month:
+Lesson:
+Study duration:
 
-I will use it to document:
+## Topics Studied
+-
 
-- Daily learning.
-- Lesson completion.
-- Code implementations.
-- Projects.
-- Technical notes.
-- Weekly reviews.
-- Monthly reviews.
-- Certificates.
-- Technical challenges.
-- Improvements and debugging.
+## What I Understood
+-
 
-## Version control workflow
+## Code and Exercises Completed
+-
 
-```bash
-git status
-git add .
-git commit -m "Complete Python Lesson 02"
-git push
+## Problems Encountered
+-
+
+## Debugging and Solutions
+-
+
+## Project Progress
+-
+
+## Self-Assessment
+Understanding: /10
+Practical ability: /10
+
+## Remaining Gaps
+-
+
+## Tomorrow's Objectives
+-
 ```
 
-Each commit should represent genuine work.
-
-Completed topics will only be marked complete after practical implementation and review.
-
 # 9. REPOSITORY STRUCTURE
+
+The repository is organised to keep all learning materials, code, projects and documentation properly arranged.
 
 ```text
 AI-Systems-Engineering-14-Months/
 │
 ├── README.md
+├── .gitignore
+│
+├── .github/
+│   └── workflows/
 │
 ├── 00-PROGRAMME-GUIDE/
 │   └── ROADMAP.md
 │
 ├── 01-PROGRAMMING-FOUNDATIONS/
-│   └── README.md
-│
-├── MONTH-01-PYTHON/
-│   ├── 01-LESSONS/
-│   ├── 02-NOTES-MARKDOWN/
-│   ├── 03-WORD-PDF-MATERIALS/
-│   ├── 04-PYTHON-CODE/
-│   ├── 05-EXERCISES/
-│   ├── 06-PRACTICAL-PROJECTS/
-│   ├── 07-ASSESSMENTS/
-│   ├── 08-CERTIFICATES/
-│   └── 09-RESOURCES/
-│
 ├── 02-MATHEMATICS-AND-DATA/
 ├── 03-MACHINE-LEARNING/
 ├── 04-DEEP-LEARNING/
@@ -558,57 +530,112 @@ AI-Systems-Engineering-14-Months/
 ├── 13-PORTFOLIO/
 │
 ├── ASSETS/
-└── .gitignore
+│
+├── MONTH-01-PYTHON/
+│   ├── 01-LESSONS/
+│   ├── 02-NOTES-MARKDOWN/
+│   ├── 03-WORD-PDF-MATERIALS/
+│   ├── 04-PYTHON-CODE/
+│   ├── 05-EXERCISES/
+│   ├── 06-PRACTICAL-PROJECTS/
+│   ├── 07-ASSESSMENTS/
+│   ├── 08-CERTIFICATES/
+│   └── 09-RESOURCES/
+│
+├── MONTH-02-SOFTWARE-ENGINEERING/
+├── MONTH-03-MATHEMATICS/
+├── MONTH-04-DATA-ENGINEERING/
+├── MONTH-05-MACHINE-LEARNING/
+├── MONTH-06-ADVANCED-MACHINE-LEARNING/
+├── MONTH-07-NEURAL-NETWORKS/
+├── MONTH-08-PYTORCH-AND-TRANSFORMERS/
+├── MONTH-09-LLM-ENGINEERING/
+├── MONTH-10-RAG-ENGINEERING/
+├── MONTH-11-AI-AGENTS/
+├── MONTH-12-AI-SYSTEMS-ENGINEERING/
+├── MONTH-13-PRODUCTION-MLOPS/
+└── MONTH-14-FINAL-CAPSTONE/
 ```
 
-# 10. CERTIFICATION STRATEGY
+The monthly folders will contain lessons, notes, code, exercises, projects, assessments, certificates and resources.
 
-Learning certificates will complement practical engineering experience.
+# 10. DOCUMENTATION STANDARDS
 
-I will prioritise reputable learning resources and record the credentials actually earned.
-
-| Provider | Learning Area |
+| Learning Material | File Format |
 |---|---|
-| Python Institute | Python programming |
-| freeCodeCamp | Programming and software development |
-| Kaggle Learn | Python, Pandas and machine learning |
-| IBM SkillsBuild | AI and data skills |
-| Microsoft Learn | Cloud and AI technologies |
-| NVIDIA | Deep learning and AI |
-| Hugging Face | Transformers and LLMs |
-| Linux Foundation | Linux and open-source engineering |
+| Python programming | `.py` |
+| Interactive experiments | `.ipynb` |
+| Personal notes | `.md` |
+| Formal learning materials | `.docx`, `.pdf` |
+| Database exercises | `.sql` |
+| Datasets | `.csv`, `.json` |
+| Diagrams | `.png`, `.svg` |
+| Certificates | PDF or official credential links |
 
-Certificates will be stored in the appropriate certification folders with their official verification links whenever available.
+Every lesson should have its corresponding Markdown explanation and practical code where applicable.
 
-Course completion and formal professional certification examinations will be tracked separately.
+# 11. CERTIFICATION STRATEGY
 
-# 11. LEARNING PRINCIPLES
+Certificates will complement practical engineering experience.
 
-These principles will guide the entire 14-month programme.
+I will prioritise reputable learning resources and record credentials actually earned.
 
-1. Understand before memorising.
-2. Write code independently.
-3. Build practical applications.
-4. Learn the mathematics behind algorithms.
-5. Understand errors instead of hiding them.
-6. Test implementations.
-7. Document technical decisions.
-8. Protect credentials and sensitive information.
-9. Maintain clean and organised code.
-10. Prioritise engineering ability over superficial progress.
+| Provider | Learning Area | Resource |
+|---|---|---|
+| Kaggle | Python, Pandas, ML | [Kaggle Learn](https://www.kaggle.com/learn) |
+| freeCodeCamp | Programming | [Learning Platform](https://www.freecodecamp.org/learn/) |
+| Hugging Face | Transformers and LLMs | [Hugging Face Learn](https://huggingface.co/learn) |
+| IBM | AI and data | [IBM SkillsBuild](https://skillsbuild.org/) |
+| Microsoft | Cloud and AI | [Microsoft Learn](https://learn.microsoft.com/training/) |
+| NVIDIA | Deep learning | [NVIDIA Training](https://www.nvidia.com/en-us/training/) |
+| Python Institute | Python | [Python Institute](https://pythoninstitute.org/) |
+| Linux Foundation | Linux and open source | [Linux Foundation](https://training.linuxfoundation.org/) |
 
+Only courses actually completed and certificates actually earned will be marked as completed.
 
-# 12. GITHUB ANALYTICS AND CONTRIBUTION STREAK
+Course completion certificates and formal professional certification examinations will be tracked separately.
+
+# 12. GITHUB WORKFLOW AND CONTRIBUTION STREAK
+
+GitHub will serve as the permanent record of my engineering development.
+
+I will use it to document:
+
+- Daily learning.
+- Lesson completion.
+- Code implementations.
+- Projects.
+- Technical notes.
+- Weekly reviews.
+- Monthly achievements.
+- Certificates.
+- Technical challenges.
+- Debugging and improvements.
+
+## Version Control Workflow
+
+```bash
+git status
+git add .
+git commit -m "Describe the work completed"
+git push origin main
+```
+
+Every commit should represent meaningful work.
+
+I will prioritise genuine engineering contributions rather than creating unnecessary commits just to increase contribution counts.
+
+# 13. GITHUB ANALYTICS AND CONTRIBUTION STREAK
 
 <div align="center">
 
 ### GitHub Statistics
 
-![GitHub Stats](./profile/stats.svg)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbdulsamadMohamedHussein&show_icons=true&theme=tokyonight&hide_border=true)
 
 ### Most Used Programming Languages
 
-![Top Languages](./profile/top-langs.svg)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulsamadMohamedHussein&layout=compact&theme=tokyonight&hide_border=true)
 
 ### Contribution Streak
 
@@ -616,16 +643,21 @@ These principles will guide the entire 14-month programme.
 
 </div>
 
+These statistics are provided by external services. Their availability and refresh frequency may vary.
 
-These cards display information provided by external GitHub statistics services. Their availability and visibility depend on the services and repository/profile settings.
+For the official contribution record, visit:
 
-## Contribution consistency
+[My GitHub Profile](https://github.com/AbdulsamadMohamedHussein)
+
+## Contribution Consistency
 
 My objective is to maintain a consistent learning and development routine.
 
-I will use GitHub commits to record meaningful progress, rather than creating unnecessary commits just to increase contribution counts.
+GitHub contributions will document meaningful engineering progress.
 
-# 13. VISUAL LEARNING ARCHITECTURE
+# 14. VISUAL LEARNING ARCHITECTURE
+
+The following diagram illustrates how the learning stages connect.
 
 ```mermaid
 flowchart TD
@@ -639,36 +671,68 @@ flowchart TD
     H --> I[Final Capstone]
 ```
 
-Each stage builds on the knowledge developed in earlier stages.
+Each stage builds on knowledge developed in earlier stages.
 
-# 14. PROGRESS AND COMPLETION POLICY
+# 15. PROGRESS AND COMPLETION POLICY
 
 This repository is an active learning programme.
 
 The roadmap describes intended learning outcomes, not achievements already obtained.
 
-Progress will be updated as work is completed.
-
 The following statuses will be used:
 
-- NOT STARTED
-- IN PROGRESS
-- COMPLETED
-- REVIEW REQUIRED
+- **NOT STARTED** — Learning has not begun.
+- **IN PROGRESS** — Learning or implementation is underway.
+- **REVIEW REQUIRED** — Initial work exists but requires further practice.
+- **COMPLETED** — Required learning, practical work and review are complete.
 
 A topic is not completed merely because a tutorial was watched.
 
-Completion requires an understanding of the topic and appropriate practical evidence.
+Completion requires understanding and appropriate practical evidence.
 
-# 15. FINAL OBJECTIVE
+## Current Learning Progress
+
+**Current stage:** Month 01 — Python Programming
+
+**Current learning milestone:** Lesson 03 — Loops and Iteration
+
+| Lesson | Topic | Documentation | Code |
+|---|---|---|---|
+| 01 | Python Introduction and Fundamentals | `lesson_1.md` | `lesson_1.py` |
+| 02 | Python Fundamentals and Practice | `lesson_2.md` | `lesson_2.py` |
+| 03 | Loops and Iteration | `lesson_3.md` | `lesson_3.py` |
+
+The lessons are organised in:
+
+- `MONTH-01-PYTHON/01-LESSONS/`
+- `MONTH-01-PYTHON/04-PYTHON-CODE/`
+
+Progress will be updated as each lesson is practised and reviewed.
+
+# 16. ENGINEERING PRINCIPLES
+
+These principles will guide the entire programme.
+
+1. Understand before memorising.
+2. Write code independently.
+3. Build practical applications.
+4. Learn the mathematics behind algorithms.
+5. Understand errors instead of hiding them.
+6. Test implementations.
+7. Document technical decisions.
+8. Protect credentials and private data.
+9. Maintain clean and organised code.
+10. Prioritise engineering ability over superficial progress.
+
+# 17. FINAL OBJECTIVE
 
 At the end of this 14-month programme, I aim to demonstrate the ability to:
 
 - Develop professional Python applications.
-- Understand mathematical foundations of AI.
+- Understand the mathematical foundations of AI.
 - Process and analyse real datasets.
-- Train and evaluate machine learning models.
-- Implement deep learning architectures.
+- Train and evaluate machine-learning models.
+- Implement deep-learning architectures.
 - Integrate large language models.
 - Develop RAG applications.
 - Engineer AI agents and automation systems.
@@ -685,10 +749,12 @@ The final capstone will bring these capabilities together in one complete AI-pow
 
 # LEARN. BUILD. TEST. DOCUMENT. IMPROVE.
 
-**14 Months of Consistent Engineering Development**
+### 14 Months of Consistent Engineering Development
 
 *Every lesson matters. Every project teaches something. Every mistake is an opportunity to improve.*
 
 [GitHub Profile](https://github.com/AbdulsamadMohamedHussein)
+
+[AI Systems Engineering Repository](https://github.com/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months)
 
 </div>
