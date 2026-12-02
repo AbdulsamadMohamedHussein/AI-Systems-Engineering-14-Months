@@ -6,14 +6,14 @@
 
 ![Programme](https://img.shields.io/badge/Programme-14%20Months-2563EB?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-AI%20Engineering-8B5CF6?style=for-the-badge)
-![Python](https://img.shields.io/badge/Primary%20Language-Python-3776AB?style=for-the-badge&logo=python)
+![Language](https://img.shields.io/badge/Primary%20Language-Python-3776AB?style=for-the-badge&logo=python)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-16A34A?style=for-the-badge)
 
 **LEARN · BUILD · EXPERIMENT · TEST · DOCUMENT · IMPROVE**
 
 *Developing the ability to design, build, integrate, evaluate, deploy and maintain complete AI-powered systems.*
 
-[Roadmap](#-the-14-month-roadmap) | [Projects](#-engineering-project-portfolio) | [Daily Learning](#-daily-learning-and-documentation) | [Certificates](#-certification-strategy) | [GitHub Analytics](#-github-analytics)
+[Roadmap](#-the-14-month-roadmap) | [Projects](#-engineering-project-portfolio) | [Daily Learning](#-daily-learning-and-documentation) | [Certificates](#-certification-strategy) | [GitHub Analytics](#-github-analytics-and-contribution-streak)
 
 </div>
 
@@ -23,7 +23,7 @@
 
 Welcome to my **14-Month AI Systems Engineering Programme**.
 
-This repository documents a structured and practical learning journey designed to develop professional engineering capabilities across:
+This repository documents a structured, intensive and practical learning journey designed to develop professional engineering capabilities across:
 
 - Python programming.
 - Software engineering.
@@ -51,6 +51,7 @@ This repository will serve as:
 5. A project development workspace.
 6. A certification archive.
 7. A professional engineering portfolio.
+8. A permanent record of technical progress.
 
 **Every important learning activity will be documented with practical evidence.**
 
@@ -342,6 +343,8 @@ Every topic will follow a structured learning cycle.
 
 The objective is to understand what we are building, why we are building it and how it works.
 
+We will not depend entirely on tutorials or AI-generated code. Independent implementation and problem-solving will be essential.
+
 # 6. TECHNOLOGY STACK
 
 These are the main technologies we intend to study throughout the programme.
@@ -422,7 +425,23 @@ Every project should include:
 - Installation instructions.
 - Testing and results.
 - Challenges and solutions.
+- Screenshots or demonstration.
 - Future improvements.
+
+## Project Evidence Gallery
+
+As projects are completed, their screenshots, diagrams and demonstrations will be added here.
+
+| Project | Status | Evidence |
+|---|---|---|
+| Student Management System | Planned | To be added |
+| Data Analysis Application | Planned | To be added |
+| Machine Learning Application | Planned | To be added |
+| Deep Learning Application | Planned | To be added |
+| AI Chatbot | Planned | To be added |
+| RAG Research Assistant | Planned | To be added |
+| AI Agent | Planned | To be added |
+| Production AI Application | Planned | To be added |
 
 # 8. DAILY LEARNING AND DOCUMENTATION
 
@@ -498,9 +517,33 @@ Practical ability: /10
 -
 ```
 
+## Documentation Philosophy
+
+Every learning day should produce useful evidence.
+
+Examples include:
+
+- Python source files.
+- Markdown explanations.
+- Mathematical notes.
+- Word and PDF learning materials.
+- Jupyter notebooks.
+- Datasets and analysis results.
+- Screenshots.
+- Diagrams.
+- Project implementations.
+
+The objective is to create a record that demonstrates actual learning and engineering ability.
+
 # 9. REPOSITORY STRUCTURE
 
-The repository is organised to keep all learning materials, code, projects and documentation properly arranged.
+The repository has two complementary organisational levels.
+
+**Subject-level folders:** Organise broader technical knowledge, reference materials and engineering foundations.
+
+**Monthly folders:** Organise the chronological learning process, daily lessons, exercises, projects and assessments.
+
+This allows the repository to maintain both a structured knowledge base and a chronological learning history.
 
 ```text
 AI-Systems-Engineering-14-Months/
@@ -510,6 +553,11 @@ AI-Systems-Engineering-14-Months/
 │
 ├── .github/
 │   └── workflows/
+│       └── update-readme-cards.yml
+│
+├── profile/
+│   ├── stats.svg
+│   └── top-langs.svg
 │
 ├── 00-PROGRAMME-GUIDE/
 │   └── ROADMAP.md
@@ -540,7 +588,8 @@ AI-Systems-Engineering-14-Months/
 │   ├── 06-PRACTICAL-PROJECTS/
 │   ├── 07-ASSESSMENTS/
 │   ├── 08-CERTIFICATES/
-│   └── 09-RESOURCES/
+│   ├── 09-RESOURCES/
+│   └── README.md
 │
 ├── MONTH-02-SOFTWARE-ENGINEERING/
 ├── MONTH-03-MATHEMATICS/
@@ -559,6 +608,8 @@ AI-Systems-Engineering-14-Months/
 
 The monthly folders will contain lessons, notes, code, exercises, projects, assessments, certificates and resources.
 
+The actual contents of each folder will grow as the programme progresses.
+
 # 10. DOCUMENTATION STANDARDS
 
 | Learning Material | File Format |
@@ -573,6 +624,24 @@ The monthly folders will contain lessons, notes, code, exercises, projects, asse
 | Certificates | PDF or official credential links |
 
 Every lesson should have its corresponding Markdown explanation and practical code where applicable.
+
+For example:
+
+```text
+MONTH-01-PYTHON/
+│
+└── 01-LESSONS/
+    ├── lesson_1.py
+    ├── lesson_1.md
+    ├── lesson_2.py
+    ├── lesson_2.md
+    ├── lesson_3.py
+    └── lesson_3.md
+```
+
+Python lessons will contain executable code with detailed comments.
+
+Mathematics, theory and other non-programming subjects will use Markdown, Word documents, PDF materials and notebooks where appropriate.
 
 # 11. CERTIFICATION STRATEGY
 
@@ -591,9 +660,35 @@ I will prioritise reputable learning resources and record credentials actually e
 | Python Institute | Python | [Python Institute](https://pythoninstitute.org/) |
 | Linux Foundation | Linux and open source | [Linux Foundation](https://training.linuxfoundation.org/) |
 
+## Certification Rules
+
+1. Each major topic should have a recommended learning resource.
+2. Prefer free learning opportunities where available.
+3. Prioritise practical exercises and assessments.
+4. Record official certificates after successfully earning them.
+5. Keep credential links and downloadable certificates.
+6. Distinguish course completion certificates from professional certification examinations.
+
 Only courses actually completed and certificates actually earned will be marked as completed.
 
-Course completion certificates and formal professional certification examinations will be tracked separately.
+## Certificate Register
+
+| Month | Provider | Course | Status | Credential |
+|---|---|---|---|---|
+| 01 | To be selected | Python Fundamentals | Planned | Pending |
+| 02 | To be selected | Software Engineering | Planned | Pending |
+| 03 | To be selected | Mathematics for AI | Planned | Pending |
+| 04 | To be selected | Data Engineering | Planned | Pending |
+| 05 | To be selected | Machine Learning | Planned | Pending |
+| 06 | To be selected | Advanced ML | Planned | Pending |
+| 07 | To be selected | Neural Networks | Planned | Pending |
+| 08 | To be selected | PyTorch and Transformers | Planned | Pending |
+| 09 | To be selected | LLM Engineering | Planned | Pending |
+| 10 | To be selected | RAG Engineering | Planned | Pending |
+| 11 | To be selected | AI Agents | Planned | Pending |
+| 12 | To be selected | AI Systems | Planned | Pending |
+| 13 | To be selected | Production AI and MLOps | Planned | Pending |
+| 14 | To be selected | Capstone | Planned | Pending |
 
 # 12. GITHUB WORKFLOW AND CONTRIBUTION STREAK
 
@@ -625,8 +720,19 @@ Every commit should represent meaningful work.
 
 I will prioritise genuine engineering contributions rather than creating unnecessary commits just to increase contribution counts.
 
+## Commit Message Examples
+
+```bash
+git commit -m "Complete Python Lesson 04"
+git commit -m "Add Python exercises on functions"
+git commit -m "Implement student management project"
+git commit -m "Add machine learning model evaluation"
+git commit -m "Document weekly engineering progress"
+```
 
 # 13. GITHUB ANALYTICS AND CONTRIBUTION STREAK
+
+GitHub analytics will help visualise development activity and programming progress.
 
 <div align="center">
 
@@ -644,17 +750,29 @@ I will prioritise genuine engineering contributions rather than creating unneces
 
 </div>
 
-These statistics are generated by automated GitHub workflows
-and external services. Their refresh frequency may vary.
+These statistics are provided by automated workflows and external services. Their availability and refresh frequency may vary.
 
-[View My GitHub Profile](https://github.com/AbdulsamadMohamedHussein)
+The statistics SVG files are generated by the GitHub Actions workflow located at:
 
+`.github/workflows/update-readme-cards.yml`
+
+Generated files are stored in:
+
+`profile/stats.svg`
+
+`profile/top-langs.svg`
+
+**Note:** The local statistics cards will appear once the workflow successfully generates and commits these files. The contribution streak is provided separately by an external service.
 
 ## Contribution Consistency
 
 My objective is to maintain a consistent learning and development routine.
 
 GitHub contributions will document meaningful engineering progress.
+
+The purpose of maintaining a contribution streak is to encourage consistency, not to manufacture activity.
+
+[View My GitHub Profile](https://github.com/AbdulsamadMohamedHussein)
 
 # 14. VISUAL LEARNING ARCHITECTURE
 
@@ -697,11 +815,11 @@ Completion requires understanding and appropriate practical evidence.
 
 **Current learning milestone:** Lesson 03 — Loops and Iteration
 
-| Lesson | Topic | Documentation | Code |
-|---|---|---|---|
-| 01 | Python Introduction and Fundamentals | `lesson_1.md` | `lesson_1.py` |
-| 02 | Python Fundamentals and Practice | `lesson_2.md` | `lesson_2.py` |
-| 03 | Loops and Iteration | `lesson_3.md` | `lesson_3.py` |
+| Lesson | Topic | Documentation | Code | Status |
+|---|---|---|---|---|
+| 01 | Python Introduction and Fundamentals | `lesson_1.md` | `lesson_1.py` | In Progress |
+| 02 | Python Fundamentals and Practice | `lesson_2.md` | `lesson_2.py` | In Progress |
+| 03 | Loops and Iteration | `lesson_3.md` | `lesson_3.py` | In Progress |
 
 The lessons are organised in:
 
@@ -709,6 +827,15 @@ The lessons are organised in:
 - `MONTH-01-PYTHON/04-PYTHON-CODE/`
 
 Progress will be updated as each lesson is practised and reviewed.
+
+## Progress Review System
+
+| Review | Frequency | Purpose |
+|---|---|---|
+| Daily | Every study day | Record learning and practical work |
+| Weekly | Every week | Review completed topics and remaining gaps |
+| Monthly | Every month | Evaluate skills, projects and certificates |
+| Programme | At the end of Month 14 | Evaluate overall engineering ability |
 
 # 16. ENGINEERING PRINCIPLES
 
@@ -724,6 +851,8 @@ These principles will guide the entire programme.
 8. Protect credentials and private data.
 9. Maintain clean and organised code.
 10. Prioritise engineering ability over superficial progress.
+11. Use reliable documentation and trusted learning resources.
+12. Build systems that are maintainable, secure and understandable.
 
 # 17. FINAL OBJECTIVE
 
@@ -741,6 +870,7 @@ At the end of this 14-month programme, I aim to demonstrate the ability to:
 - Test and debug complex applications.
 - Deploy and monitor AI-powered software.
 - Document complete engineering projects.
+- Design and integrate complete AI-powered systems.
 
 The final capstone will bring these capabilities together in one complete AI-powered application.
 
