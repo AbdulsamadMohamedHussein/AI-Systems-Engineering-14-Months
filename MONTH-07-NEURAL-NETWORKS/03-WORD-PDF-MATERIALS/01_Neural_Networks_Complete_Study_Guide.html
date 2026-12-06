@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@page { size: A4; margin: 22mm 19mm 22mm 19mm; }
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #253247;
+    font-size: 11pt;
+    line-height: 1.65;
+}
+h1 {
+    color: #123B66;
+    font-size: 25pt;
+    border-bottom: 3px solid #16A6A1;
+    padding-bottom: 12px;
+}
+h2 {
+    color: #176B87;
+    font-size: 16pt;
+    margin-top: 25px;
+}
+p { margin: 9px 0; }
+.formula {
+    background: #EAF3FA;
+    border-left: 4px solid #168DAD;
+    padding: 12px;
+    font-family: Cambria, Georgia, serif;
+    font-size: 13pt;
+    font-weight: bold;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 15px 0;
+}
+td, th {
+    border: 1px solid #B9C9D8;
+    padding: 8px;
+    text-align: left;
+}
+th {
+    background: #16466D;
+    color: white;
+}
+tr:nth-child(even) { background: #EFF5F9; }
+pre {
+    background: #EEF2F6;
+    border: 1px solid #CAD5E0;
+    padding: 12px;
+    font-family: Consolas, monospace;
+    font-size: 9pt;
+}
+li { margin-bottom: 6px; }
+.subtitle {
+    color: #64748B;
+    font-size: 13pt;
+}
+.footer {
+    border-top: 1px solid #CBD5E1;
+    margin-top: 35px;
+    padding-top: 10px;
+    color: #64748B;
+    font-size: 9pt;
+}
+</style>
+</head>
+<body>
+<p style="color:#168DAD;font-weight:bold;">
+AI SYSTEMS ENGINEERING | MONTH 07
+</p>
+<h1>NEURAL NETWORKS - COMPLETE STUDY GUIDE</h1>
+<p class="subtitle">Artificial Neurons, Perceptrons, Learning and Deep Learning</p>
+<hr>
+<h2>1. Introduction to Neural Networks</h2>
+<p>An artificial neural network (ANN) is a computational model
+composed of interconnected processing units called neurons.
+It learns numerical relationships from training examples by
+adjusting trainable parameters.</p>
+
+<h2>2. Anatomy of an Artificial Neuron</h2>
+<table>
+<tr><th>Component</th><th>Meaning</th><th>Engineering importance</th></tr>
+<tr><td>Input</td><td>Numerical feature</td><td>Represents information supplied to the model.</td></tr>
+<tr><td>Weight</td><td>Trainable coefficient</td><td>Controls the contribution of an input.</td></tr>
+<tr><td>Bias</td><td>Trainable offset</td><td>Shifts the neuron's activation threshold.</td></tr>
+<tr><td>Weighted sum</td><td>Combined input</td><td>Produces the pre-activation value.</td></tr>
+<tr><td>Activation</td><td>Nonlinear function</td><td>Allows nonlinear pattern learning.</td></tr>
+<tr><td>Output</td><td>Neuron result</td><td>Feeds the next layer or final prediction.</td></tr>
+</table>
+
+<h2>3. Mathematical Model</h2>
+<p><b>Weighted sum:</b></p>
+<p class="formula">z = xâ‚wâ‚ + xâ‚‚wâ‚‚ + ... + xâ‚™wâ‚™ + b</p>
+<p><b>Activation:</b></p>
+<p class="formula">a = f(z)</p>
+
+<h2>4. Numerical Example</h2>
+<p>Let x = [0.8, 0.4, 0.9], w = [0.5, 0.3, 0.7],
+and b = 0.2.</p>
+<p>z = (0.8 Ã— 0.5) + (0.4 Ã— 0.3) + (0.9 Ã— 0.7) + 0.2</p>
+<p>z = 0.4 + 0.12 + 0.63 + 0.2 = 1.35</p>
+<p>Using sigmoid: a = 1 / (1 + eâ»Â¹Â·Â³âµ) â‰ˆ 0.7941</p>
+
+<h2>5. Network Architecture</h2>
+<pre>
+INPUT LAYER
+     |
+     v
+HIDDEN LAYER 1
+     |
+     v
+HIDDEN LAYER 2
+     |
+     v
+OUTPUT LAYER
+     |
+     v
+PREDICTION
+</pre>
+
+<h2>6. How Neural Networks Learn</h2>
+<ol>
+<li>Receive training data.</li>
+<li>Perform forward propagation.</li>
+<li>Generate predictions.</li>
+<li>Calculate a loss value.</li>
+<li>Calculate gradients through backpropagation.</li>
+<li>Update weights and biases using an optimizer.</li>
+<li>Repeat until the training process stops.</li>
+</ol>
+
+<h2>7. Neural Network Applications</h2>
+<ul>
+<li>Computer vision and image classification.</li>
+<li>Speech recognition and audio processing.</li>
+<li>Machine translation and natural language processing.</li>
+<li>Forecasting and anomaly detection.</li>
+<li>Large language models and generative AI.</li>
+<li>Recommendation systems and intelligent automation.</li>
+</ul>
+
+<h2>8. Engineering Questions</h2>
+<ol>
+<li>What is the difference between a biological and artificial neuron?</li>
+<li>Why are weights trainable?</li>
+<li>What does bias contribute?</li>
+<li>Why are nonlinear activation functions necessary?</li>
+<li>How does a neural network improve its predictions?</li>
+</ol>
+<div class="footer">
+AI Systems Engineering - Month 07: Neural Networks
+<br>Educational study material - For learning and practical use.
+</div>
+</body>
+</html>
