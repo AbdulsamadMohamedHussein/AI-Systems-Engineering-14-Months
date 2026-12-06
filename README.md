@@ -1,6 +1,4 @@
-
-
-\<div align="center">
+&#x20;\<div align="center">
 
 \<img src="ASSETS/ai-engineering-banner.png" width="100%" alt="AI Systems Engineering Banner">
 
@@ -8,18 +6,15 @@
 
 ### THE 14-MONTH AI ENGINEERING DEVELOPMENT PROGRAMME
 
-\<p>
-\<img src="[https://img.shields.io/badge/PROGRAMME-14_MONTHS-2563EB?style=for-the-badge](https://img.shields.io/badge/PROGRAMME-14_MONTHS-2563EB?style=for-the-badge)">
-\<img src="[https://img.shields.io/badge/LEARNING-PRACTICAL_AI-8B5CF6?style=for-the-badge](https://img.shields.io/badge/LEARNING-PRACTICAL_AI-8B5CF6?style=for-the-badge)">
-\<img src="[https://img.shields.io/badge/PRIMARY_LANGUAGE-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PRIMARY_LANGUAGE-PYTHON-3776AB?style=for-the-badge\&logo=python\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/STATUS-IN_PROGRESS-16A34A?style=for-the-badge](https://img.shields.io/badge/STATUS-IN_PROGRESS-16A34A?style=for-the-badge)">
-\</p>
+\<p> \<img src="[https://img.shields.io/badge/PROGRAMME-14_MONTHS-2563EB?style=for-the-badge](https://img.shields.io/badge/PROGRAMME-14_MONTHS-2563EB?style=for-the-badge)"> \<img src="[https://img.shields.io/badge/LEARNING-PRACTICAL_AI-8B5CF6?style=for-the-badge](https://img.shields.io/badge/LEARNING-PRACTICAL_AI-8B5CF6?style=for-the-badge)"> \<img src="[https://img.shields.io/badge/PRIMARY_LANGUAGE-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PRIMARY_LANGUAGE-PYTHON-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"> \<img src="[https://img.shields.io/badge/STATUS-IN_PROGRESS-16A34A?style=for-the-badge](https://img.shields.io/badge/STATUS-IN_PROGRESS-16A34A?style=for-the-badge)"> \</p>
+
+\<p> \<img src="[https://img.shields.io/github/last-commit/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months?style=flat-square&color=blue](https://img.shields.io/github/last-commit/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months?style=flat-square\&color=blue)" alt="Last commit"> \<img src="[https://img.shields.io/github/repo-size/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months?style=flat-square](https://img.shields.io/github/repo-size/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months?style=flat-square)" alt="Repository size"> \<img src="[https://img.shields.io/github/languages/count/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months?style=flat-square](https://img.shields.io/github/languages/count/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months?style=flat-square)" alt="Languages"> \<img src="[https://img.shields.io/github/stars/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months?style=flat-square](https://img.shields.io/github/stars/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months?style=flat-square)" alt="Stars"> \</p>
 
 **LEARN · UNDERSTAND · CODE · EXPERIMENT · BUILD · DOCUMENT · IMPROVE**
 
 *An intensive, structured journey towards becoming an AI Systems Engineer.*
 
-[14-Month Roadmap](#-the-14-month-roadmap) • [Learning Progress](#-our-learning-progress) • [Projects](#-engineering-projects) • [Technology Stack](#-technology-stack)
+[14-Month Roadmap](#-03-the-14-month-roadmap) • [Learning Progress](#-04-our-learning-progress) • [Projects](#-08-engineering-projects) • [Technology Stack](#-09-technology-stack)
 
 \</div>
 
@@ -29,40 +24,41 @@
 
 Welcome to my **AI Systems Engineering – 14-Month Programme**.
 
-I'm Abdulsamad Mohamed Hussein, pursuing a Bachelor's degree in Artificial Intelligence.
+I'm **Abdulsamad Mohamed Hussein**, pursuing a Bachelor's degree in Artificial Intelligence.
 
 This repository documents my practical journey from programming fundamentals to designing, developing, integrating and deploying intelligent systems.
 
 The programme is designed around one central objective:
 
-**To develop the knowledge and practical engineering skills required to build complete AI-powered applications from the ground up.**
+> **To develop the knowledge and practical engineering skills required to build complete AI-powered applications from the ground up.**
 
-This includes:
+### What this programme covers
 
-- Python programming and software engineering.
-- Mathematics for Artificial Intelligence.
-- Data science and data engineering.
-- Machine Learning.
-- Neural Networks.
-- Deep Learning.
-- Computer Vision.
-- PyTorch and Transformers.
-- Large Language Models.
-- Retrieval-Augmented Generation (RAG).
-- AI Agents and automation.
-- Backend engineering and APIs.
-- Production AI and MLOps.
+- Python Programming and Software Engineering
+- Mathematics for Artificial Intelligence
+- Data Science and Data Engineering
+- Machine Learning
+- Neural Networks
+- Deep Learning
+- Computer Vision
+- PyTorch and Transformers
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Automation
+- Backend Engineering and APIs
+- Databases and Data Systems
+- Production AI and MLOps
 
-This repository is my:
+### What this repository represents
 
-- Technical knowledge base.
-- Daily learning journal.
-- Python coding laboratory.
-- Mathematical notes archive.
-- Practical engineering workspace.
-- Project portfolio.
-- Assessment and certification archive.
-- Record of continuous improvement.
+- My technical knowledge base.
+- My daily learning journal.
+- My Python coding laboratory.
+- My mathematical notes archive.
+- My practical engineering workspace.
+- My project portfolio.
+- My assessment and certification archive.
+- My record of continuous improvement.
 
 ---
 
@@ -72,15 +68,15 @@ The objective is not simply to learn programming languages or use existing AI to
 
 I want to understand how intelligent systems work internally.
 
-I want to be able to:
+I want to develop the ability to:
 
-1. Understand a real-world engineering problem.
-2. Design a suitable technical architecture.
+1. Understand real-world engineering problems.
+2. Design suitable technical architectures.
 3. Process and prepare data.
 4. Develop and evaluate machine-learning models.
 5. Build neural networks and deep-learning applications.
-6. Integrate language models.
-7. Develop retrieval and agent workflows.
+6. Integrate large language models.
+7. Develop retrieval and AI-agent workflows.
 8. Build APIs and connect databases.
 9. Test, debug and optimise applications.
 10. Deploy and maintain complete AI systems.
@@ -113,9 +109,9 @@ The goal is to understand how these components work together to form reliable in
 Our programme follows eight major learning stages.
 
 \<details open>
-\<summary>\<b>STAGE 01 — Programming Foundations | Months 01–02\</b>\</summary>
+\<summary>\<strong>STAGE 01 — Programming Foundations | Months 01–02\</strong>\</summary>
 
-**Primary language: Python**
+### Primary language: Python
 
 Topics:
 
@@ -142,9 +138,9 @@ Topics:
 \</details>
 
 \<details>
-\<summary>\<b>STAGE 02 — Mathematics and Data Engineering | Months 03–04\</b>\</summary>
+\<summary>\<strong>STAGE 02 — Mathematics and Data Engineering | Months 03–04\</strong>\</summary>
 
-Mathematics:
+### Mathematics
 
 - Linear algebra.
 - Vectors and matrices.
@@ -156,7 +152,7 @@ Mathematics:
 - Statistical distributions.
 - Optimisation.
 
-Data engineering:
+### Data Engineering
 
 - NumPy.
 - Pandas.
@@ -172,7 +168,7 @@ Data engineering:
 \</details>
 
 \<details>
-\<summary>\<b>STAGE 03 — Machine Learning | Months 05–06\</b>\</summary>
+\<summary>\<strong>STAGE 03 — Machine Learning | Months 05–06\</strong>\</summary>
 
 - Supervised learning.
 - Unsupervised learning.
@@ -188,14 +184,14 @@ Data engineering:
 - Overfitting and underfitting.
 - Model selection.
 
-Main technology: Scikit-learn.
+**Main technology:** Scikit-learn.
 
 **Expected outcome:** Develop, train and evaluate machine-learning models.
 
 \</details>
 
 \<details>
-\<summary>\<b>STAGE 04 — Deep Learning and Computer Vision | Months 07–08\</b>\</summary>
+\<summary>\<strong>STAGE 04 — Deep Learning and Computer Vision | Months 07–08\</strong>\</summary>
 
 - Artificial neural networks.
 - Neurons, weights and biases.
@@ -214,7 +210,7 @@ Main technology: Scikit-learn.
 - Transformers.
 - GPU computing.
 
-Main technologies:
+**Main technologies:**
 
 - PyTorch.
 - TensorFlow.
@@ -224,7 +220,8 @@ Main technologies:
 
 \</details>
 
-\<details> \<summary>\<b>STAGE 05 — LLM Engineering and RAG | Months 09–10\</b>\</summary>
+\<details>
+\<summary>\<strong>STAGE 05 — LLM Engineering and RAG | Months 09–10\</strong>\</summary>
 
 - Large Language Model fundamentals.
 - Tokenisation.
@@ -245,7 +242,7 @@ Main technologies:
 \</details>
 
 \<details>
-\<summary>\<b>STAGE 06 — AI Agents and Automation | Months 11–12\</b>\</summary>
+\<summary>\<strong>STAGE 06 — AI Agents and Automation | Months 11–12\</strong>\</summary>
 
 - AI agent architecture.
 - Tool calling.
@@ -264,7 +261,7 @@ Main technologies:
 \</details>
 
 \<details>
-\<summary>\<b>STAGE 07 — Production AI Engineering | Month 13\</b>\</summary>
+\<summary>\<strong>STAGE 07 — Production AI Engineering | Month 13\</strong>\</summary>
 
 - Backend architecture.
 - FastAPI.
@@ -284,7 +281,7 @@ Main technologies:
 \</details>
 
 \<details>
-\<summary>\<b>STAGE 08 — Final Engineering Capstone | Month 14\</b>\</summary>
+\<summary>\<strong>STAGE 08 — Final Engineering Capstone | Month 14\</strong>\</summary>
 
 - Select a real-world problem.
 - Design system architecture.
@@ -305,13 +302,16 @@ Main technologies:
 
 # 📈 04. OUR LEARNING PROGRESS
 
-\<badge color="success">CURRENTLY WORKING THROUGH MONTH 01\</badge>
+\<p>
+\<img src="[https://img.shields.io/badge/CURRENT_STAGE-MONTH_01-2563EB?style=for-the-badge](https://img.shields.io/badge/CURRENT_STAGE-MONTH_01-2563EB?style=for-the-badge)">
+\<img src="[https://img.shields.io/badge/PYTHON_PROGRESS-DAY_12-16A34A?style=for-the-badge](https://img.shields.io/badge/PYTHON_PROGRESS-DAY_12-16A34A?style=for-the-badge)">
+\</p>
 
 ## Python Programming — Days 01–12
 
 We started with Python programming and have progressively developed our understanding through daily lessons, practical code and technical documentation.
 
-### Topics covered in our learning journey
+### Learning milestones
 
 | Day       | Topic                                  | Progress |
 | --------- | -------------------------------------- | -------- |
@@ -325,7 +325,9 @@ We started with Python programming and have progressively developed our understa
 | Day 11    | Exception Handling                     | Studied  |
 | Day 12    | Modules and Packages                   | Studied  |
 
-*The table records our learning milestones; the early and unspecified days are not assigned invented lesson titles.*
+*The early and unspecified days are not assigned invented lesson titles.*
+
+## Detailed Python Learning
 
 ### Day 05 — Functions and Modular Programming
 
@@ -404,7 +406,7 @@ Key concepts:
 
 ## Our Python Learning Philosophy
 
-Every lesson includes practical work.
+Every lesson involves practical work.
 
 ```mermaid
 flowchart TD
@@ -418,7 +420,7 @@ flowchart TD
     H --> I["Publish to GitHub"]
 ```
 
-The objective is to understand the code, not merely copy it.
+**The objective is to understand the code, not merely copy it.**
 
 ---
 
@@ -439,7 +441,7 @@ We are developing skills in:
 | Version control    | Git and GitHub                    |
 | Testing            | Python testing fundamentals       |
 
-### Daily lesson organisation
+## Daily lesson organisation
 
 ```text
 MONTH-01-PYTHON/
@@ -559,7 +561,7 @@ flowchart TD
 - Object detection.
 - Model evaluation.
 
-**Planned practical projects:**
+### Planned Practical Projects
 
 1. Handwritten digit classification.
 2. Image classification.
@@ -567,7 +569,7 @@ flowchart TD
 4. Transfer learning experiment.
 5. Object detection application.
 
-These are future learning and project targets, not completed projects.
+*These are future learning and project targets, not completed projects.*
 
 ---
 
@@ -588,6 +590,8 @@ Practical projects will demonstrate how theoretical knowledge is applied.
 | AI Agent                       | Python, Agent Tools   | Planned     |
 | Production AI Application      | FastAPI, Docker       | Planned     |
 
+### Project Documentation Standards
+
 Each completed project will include:
 
 - Problem statement.
@@ -605,41 +609,53 @@ Each completed project will include:
 
 # 🛠️ 09. TECHNOLOGY STACK
 
+Our programme introduces technologies progressively as we develop the necessary foundations.
+
 ## Programming Languages
 
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)">
+\</p>
 
-\
+## Data Science and Analysis
 
-
-## Data Science
-
-
-
-\
-
+\<p>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)">
+\<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)">
+\</p>
 
 ## Machine Learning and Deep Learning
 
-
-
-\
-
+\<p>
+\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)">
+\</p>
 
 ## LLM and AI Engineering
 
+\<p>
+\<img src="[https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)">
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)">
+\<img src="[https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge)">
+\<img src="[https://img.shields.io/badge/Vector_Databases-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Vector_Databases-6A5ACD?style=for-the-badge)">
+\</p>
 
-\
+## Backend and Engineering Tools
 
-
-## Engineering Tools
-
-
-
-
-\
-
-
-*Technologies are introduced progressively throughout the programme.*
+\<p>
+\<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)">
+\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)">
+\</p>
 
 ---
 
@@ -649,6 +665,9 @@ Each completed project will include:
 AI-Systems-Engineering-14-Months/
 │
 ├── README.md
+│
+├── ASSETS/
+│   └── ai-engineering-banner.png
 │
 ├── MONTH-01-PYTHON/
 │   ├── 01-LESSONS/
@@ -684,9 +703,9 @@ AI-Systems-Engineering-14-Months/
 
 ### GitHub Statistics
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=AbdulsamadMohamedHussein&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=AbdulsamadMohamedHussein\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=AbdulsamadMohamedHussein&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=AbdulsamadMohamedHussein\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics">
 
-\<img width="49%" src="[https://streak-stats.demolab.com?user=AbdulsamadMohamedHussein&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=AbdulsamadMohamedHussein\&theme=tokyonight\&hide_border=true)" alt="Contribution streak">
+\<img width="49%" src="[https://streak-stats.demolab.com?user=AbdulsamadMohamedHussein&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=AbdulsamadMohamedHussein\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak">
 
 \<br>\<br>
 
@@ -696,15 +715,35 @@ AI-Systems-Engineering-14-Months/
 
 \<br>\<br>
 
-### Contribution Activity
+### Profile Summary
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=AbdulsamadMohamedHussein&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=AbdulsamadMohamedHussein\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution activity">
+\<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdulsamadMohamedHussein&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdulsamadMohamedHussein\&theme=tokyonight)" alt="GitHub profile summary">
 
 \</div>
 
 ---
 
-# 🐍 12. CONTRIBUTION SNAKE
+# 📈 12. CONTRIBUTION ACTIVITY
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=AbdulsamadMohamedHussein&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=AbdulsamadMohamedHussein\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub contribution activity">
+
+\</div>
+
+---
+
+# 🏆 13. GITHUB ACHIEVEMENTS
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=AbdulsamadMohamedHussein&theme=tokyonight&no-frame=true&column=6](https://github-profile-trophy.vercel.app/?username=AbdulsamadMohamedHussein\&theme=tokyonight\&no-frame=true\&column=6)" alt="GitHub trophies">
+
+\</div>
+
+---
+
+# 🐍 14. CONTRIBUTION SNAKE
 
 \<div align="center">
 
@@ -716,11 +755,31 @@ AI-Systems-Engineering-14-Months/
 
 ---
 
-# 📖 13. DAILY LEARNING AND DOCUMENTATION
+# 👾 15. PAC-MAN CONTRIBUTION GAME
+
+\<div align="center">
+
+\<img src="[https://pacman.abozanona.me?username=AbdulsamadMohamedHussein](https://pacman.abozanona.me?username=AbdulsamadMohamedHussein)" width="100%" alt="Pac-Man contribution graph">
+
+\</div>
+
+---
+
+# 💬 16. RANDOM DEVELOPER QUOTE
+
+\<div align="center">
+
+\<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)" width="100%" alt="Random developer quote">
+
+\</div>
+
+---
+
+# 📖 17. DAILY LEARNING AND DOCUMENTATION
 
 Every learning day should generate useful technical evidence.
 
-Our daily learning documentation includes:
+### Documentation formats
 
 | Material                | Format          |
 | ----------------------- | --------------- |
@@ -733,7 +792,7 @@ Our daily learning documentation includes:
 | Data                    | `.csv`, `.json` |
 | Diagrams                | `.png`, `.svg`  |
 
-### Daily learning cycle
+### Daily Learning Cycle
 
 1. Theory and explanations.
 2. Mathematical understanding where applicable.
@@ -746,7 +805,7 @@ Our daily learning documentation includes:
 9. GitHub publication.
 10. Review and assessment.
 
-### Daily learning log
+### Daily Learning Log Template
 
 ```markdown
 # DAY XX — LEARNING LOG
@@ -772,7 +831,7 @@ Our daily learning documentation includes:
 
 ---
 
-# 🏅 14. ASSESSMENT AND CERTIFICATION
+# 🏅 18. ASSESSMENT AND CERTIFICATION
 
 Learning will be evaluated through:
 
@@ -784,7 +843,7 @@ Learning will be evaluated through:
 - Technical explanations.
 - Final capstone evaluation.
 
-Potential learning resources:
+### Learning Resources
 
 | Provider                                                  | Learning Area         |
 | --------------------------------------------------------- | --------------------- |
@@ -800,29 +859,29 @@ Only certificates actually earned will be recorded as completed.
 
 ---
 
-# 🔄 15. GITHUB DEVELOPMENT WORKFLOW
+# 🔄 19. GITHUB DEVELOPMENT WORKFLOW
 
 GitHub is our permanent record of engineering development.
 
 Our standard workflow:
 
 ```bash
-# Check repository status
+# 1. Check repository status
 git status
 
-# Stage the relevant learning files
+# 2. Stage relevant learning files
 git add .
 
-# Create a meaningful commit
-git commit -m "Add Python Day 12 Modules and Packages"
+# 3. Create a meaningful commit
+git commit -m "Add Python learning progress"
 
-# Synchronise with GitHub
+# 4. Synchronise with GitHub
 git pull --rebase origin main
 
-# Publish the work
+# 5. Publish the work
 git push origin main
 
-# Verify
+# 6. Verify
 git status
 ```
 
@@ -830,7 +889,7 @@ Every commit should represent genuine learning, improvements or engineering work
 
 ---
 
-# 🎯 16. FINAL PROGRAMME OBJECTIVES
+# 🎯 20. FINAL PROGRAMME OBJECTIVES
 
 By the end of the 14-month programme, I aim to demonstrate the ability to:
 
@@ -855,7 +914,7 @@ The final capstone will bring these capabilities together in one practical engin
 
 ---
 
-# ⚡ 17. ENGINEERING PRINCIPLES
+# ⚡ 21. ENGINEERING PRINCIPLES
 
 1. Understand before memorising.
 2. Code independently.
@@ -870,6 +929,22 @@ The final capstone will bring these capabilities together in one practical engin
 
 ---
 
+# 🤝 22. CONNECT WITH ME
+
+\<div align="center">
+
+\<a href="[https://github.com/AbdulsamadMohamedHussein](https://github.com/AbdulsamadMohamedHussein)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
+\</a>
+
+\<a href="[https://www.instagram.com/abdisirmad/](https://www.instagram.com/abdisirmad/)">
+\<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram">
+\</a>
+
+\</div>
+
+---
+
 \<div align="center">
 
 # 🚀 LEARN. BUILD. ENGINEER. REPEAT.
@@ -880,8 +955,14 @@ The final capstone will bring these capabilities together in one practical engin
 
 *Every lesson matters. Every project builds experience. Every challenge develops engineering ability.*
 
-[MY GITHUB PROFILE](https://github.com/AbdulsamadMohamedHussein)
+\<br>
 
-[VIEW THIS REPOSITORY](https://github.com/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months)
+\<a href="[https://github.com/AbdulsamadMohamedHussein](https://github.com/AbdulsamadMohamedHussein)">
+\<img src="[https://img.shields.io/badge/VISIT_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VISIT_MY_GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Visit my GitHub">
+\</a>
+
+\<br>\<br>
+
+**BUILT WITH CURIOSITY, DISCIPLINE AND CONSISTENT ENGINEERING.**
 
 \</div>
