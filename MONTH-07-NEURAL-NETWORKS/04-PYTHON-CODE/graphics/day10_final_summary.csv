@@ -1,0 +1,2 @@
+Selected_Search,Best_CV_Accuracy,Final_Test_Accuracy,Best_Parameters
+RandomizedSearchCV,0.9399987820102919,0.93,"{'network__alpha': np.float64(0.00016480446427978953), 'network__hidden_layer_sizes': (128, 64), 'network__learning_rate_init': np.float64(0.0014648955132800737)}"
