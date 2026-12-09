@@ -1,0 +1,10 @@
+Experiment,Metric,Result
+Classification,Best Model,Random Forest
+Classification,Accuracy,0.9175
+Classification,Precision,0.8928571428571429
+Classification,Recall,0.8264462809917356
+Classification,F1 Score,0.8583690987124464
+Regression,Best Model,Linear Regression
+Regression,MAE,17.97293595721472
+Regression,RMSE,22.73040819006688
+Regression,R2,0.9721696124338831
