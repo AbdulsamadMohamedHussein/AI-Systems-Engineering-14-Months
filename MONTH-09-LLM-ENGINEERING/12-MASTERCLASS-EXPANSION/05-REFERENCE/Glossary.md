@@ -1,0 +1,266 @@
+# LLM Engineering Glossary
+
+- **Api Key:** Add a precise definition, an example and a limitation.
+- **Json:** Add a precise definition, an example and a limitation.
+- **Mrr:** Add a precise definition, an example and a limitation.
+- **Pii:** Add a precise definition, an example and a limitation.
+- **Rag:** Add a precise definition, an example and a limitation.
+- **Ablation:** Add a precise definition, an example and a limitation.
+- **Abstention:** Add a precise definition, an example and a limitation.
+- **Acceptance Threshold:** Add a precise definition, an example and a limitation.
+- **Access Control:** Add a precise definition, an example and a limitation.
+- **Adapter:** Add a precise definition, an example and a limitation.
+- **Alert:** Add a precise definition, an example and a limitation.
+- **Allowlist:** Add a precise definition, an example and a limitation.
+- **Ambiguity:** Add a precise definition, an example and a limitation.
+- **Answer Relevance:** Add a precise definition, an example and a limitation.
+- **Application Boundary:** Add a precise definition, an example and a limitation.
+- **Architecture:** Add a precise definition, an example and a limitation.
+- **Arguments:** Add a precise definition, an example and a limitation.
+- **Assistant Message:** Add a precise definition, an example and a limitation.
+- **Audit Log:** Add a precise definition, an example and a limitation.
+- **Authentication:** Add a precise definition, an example and a limitation.
+- **Authorization:** Add a precise definition, an example and a limitation.
+- **Automated Metric:** Add a precise definition, an example and a limitation.
+- **Availability:** Add a precise definition, an example and a limitation.
+- **Backend:** Add a precise definition, an example and a limitation.
+- **Backpressure:** Add a precise definition, an example and a limitation.
+- **Baseline:** Add a precise definition, an example and a limitation.
+- **Batching:** Add a precise definition, an example and a limitation.
+- **Benchmark:** Add a precise definition, an example and a limitation.
+- **Block:** Add a precise definition, an example and a limitation.
+- **Budget:** Add a precise definition, an example and a limitation.
+- **Byte Pair Encoding:** Add a precise definition, an example and a limitation.
+- **Cache:** Add a precise definition, an example and a limitation.
+- **Capability:** Add a precise definition, an example and a limitation.
+- **Causal Mask:** Add a precise definition, an example and a limitation.
+- **Chain Decomposition:** Add a precise definition, an example and a limitation.
+- **Chunk:** Add a precise definition, an example and a limitation.
+- **Chunk Size:** Add a precise definition, an example and a limitation.
+- **Chunking:** Add a precise definition, an example and a limitation.
+- **Circuit Breaker:** Add a precise definition, an example and a limitation.
+- **Citation:** Add a precise definition, an example and a limitation.
+- **Citation Precision:** Add a precise definition, an example and a limitation.
+- **Citation Recall:** Add a precise definition, an example and a limitation.
+- **Claim Extraction:** Add a precise definition, an example and a limitation.
+- **Clarification:** Add a precise definition, an example and a limitation.
+- **Client:** Add a precise definition, an example and a limitation.
+- **Concurrency:** Add a precise definition, an example and a limitation.
+- **Confidence Interval:** Add a precise definition, an example and a limitation.
+- **Configuration:** Add a precise definition, an example and a limitation.
+- **Confounder:** Add a precise definition, an example and a limitation.
+- **Consent:** Add a precise definition, an example and a limitation.
+- **Constraint:** Add a precise definition, an example and a limitation.
+- **Context:** Add a precise definition, an example and a limitation.
+- **Context Assembly:** Add a precise definition, an example and a limitation.
+- **Context Length:** Add a precise definition, an example and a limitation.
+- **Context Window:** Add a precise definition, an example and a limitation.
+- **Control:** Add a precise definition, an example and a limitation.
+- **Conversation History:** Add a precise definition, an example and a limitation.
+- **Conversation Policy:** Add a precise definition, an example and a limitation.
+- **Correlation Id:** Add a precise definition, an example and a limitation.
+- **Cosine Similarity:** Add a precise definition, an example and a limitation.
+- **Cost:** Add a precise definition, an example and a limitation.
+- **Cost Estimate:** Add a precise definition, an example and a limitation.
+- **Cost Per Task:** Add a precise definition, an example and a limitation.
+- **Critique:** Add a precise definition, an example and a limitation.
+- **Dashboard:** Add a precise definition, an example and a limitation.
+- **Data Contract:** Add a precise definition, an example and a limitation.
+- **Data Layer:** Add a precise definition, an example and a limitation.
+- **Data Leakage:** Add a precise definition, an example and a limitation.
+- **Data Minimization:** Add a precise definition, an example and a limitation.
+- **Decoder:** Add a precise definition, an example and a limitation.
+- **Decoding:** Add a precise definition, an example and a limitation.
+- **Deduplication:** Add a precise definition, an example and a limitation.
+- **Degraded Mode:** Add a precise definition, an example and a limitation.
+- **Delimiter:** Add a precise definition, an example and a limitation.
+- **Dependency Injection:** Add a precise definition, an example and a limitation.
+- **Dependent Variable:** Add a precise definition, an example and a limitation.
+- **Deployment:** Add a precise definition, an example and a limitation.
+- **Deployment Plan:** Add a precise definition, an example and a limitation.
+- **Determinism:** Add a precise definition, an example and a limitation.
+- **Detokenization:** Add a precise definition, an example and a limitation.
+- **Developer Instruction:** Add a precise definition, an example and a limitation.
+- **Developer Message:** Add a precise definition, an example and a limitation.
+- **Dimension:** Add a precise definition, an example and a limitation.
+- **Distance Metric:** Add a precise definition, an example and a limitation.
+- **Document Id:** Add a precise definition, an example and a limitation.
+- **Documentation:** Add a precise definition, an example and a limitation.
+- **Dot Product:** Add a precise definition, an example and a limitation.
+- **Drift:** Add a precise definition, an example and a limitation.
+- **Embedding:** Add a precise definition, an example and a limitation.
+- **Encoder:** Add a precise definition, an example and a limitation.
+- **Endpoint:** Add a precise definition, an example and a limitation.
+- **Enum:** Add a precise definition, an example and a limitation.
+- **Error Rate:** Add a precise definition, an example and a limitation.
+- **Evaluation:** Add a precise definition, an example and a limitation.
+- **Evaluation Set:** Add a precise definition, an example and a limitation.
+- **Evidence:** Add a precise definition, an example and a limitation.
+- **Example Selection:** Add a precise definition, an example and a limitation.
+- **Exception:** Add a precise definition, an example and a limitation.
+- **Experiment Log:** Add a precise definition, an example and a limitation.
+- **Exponential Backoff:** Add a precise definition, an example and a limitation.
+- **Fact Checking:** Add a precise definition, an example and a limitation.
+- **Failure Recovery:** Add a precise definition, an example and a limitation.
+- **Faithfulness:** Add a precise definition, an example and a limitation.
+- **Fallback:** Add a precise definition, an example and a limitation.
+- **Feed-Forward Network:** Add a precise definition, an example and a limitation.
+- **Few-Shot:** Add a precise definition, an example and a limitation.
+- **Few-Shot Example:** Add a precise definition, an example and a limitation.
+- **Frontend:** Add a precise definition, an example and a limitation.
+- **Function Schema:** Add a precise definition, an example and a limitation.
+- **Generation:** Add a precise definition, an example and a limitation.
+- **Greedy Decoding:** Add a precise definition, an example and a limitation.
+- **Ground Truth:** Add a precise definition, an example and a limitation.
+- **Grounding:** Add a precise definition, an example and a limitation.
+- **Hallucination:** Add a precise definition, an example and a limitation.
+- **Handoff:** Add a precise definition, an example and a limitation.
+- **Header:** Add a precise definition, an example and a limitation.
+- **History:** Add a precise definition, an example and a limitation.
+- **Human Evaluation:** Add a precise definition, an example and a limitation.
+- **Human Oversight:** Add a precise definition, an example and a limitation.
+- **Hybrid Search:** Add a precise definition, an example and a limitation.
+- **Hypothesis:** Add a precise definition, an example and a limitation.
+- **Idempotency:** Add a precise definition, an example and a limitation.
+- **Independent Variable:** Add a precise definition, an example and a limitation.
+- **Inference:** Add a precise definition, an example and a limitation.
+- **Ingestion:** Add a precise definition, an example and a limitation.
+- **Input Tokens:** Add a precise definition, an example and a limitation.
+- **Instruction Hierarchy:** Add a precise definition, an example and a limitation.
+- **Instruction Tuning:** Add a precise definition, an example and a limitation.
+- **Interface:** Add a precise definition, an example and a limitation.
+- **Jitter:** Add a precise definition, an example and a limitation.
+- **Judge Model:** Add a precise definition, an example and a limitation.
+- **Language Model:** Add a precise definition, an example and a limitation.
+- **Latency:** Add a precise definition, an example and a limitation.
+- **Layer Normalization:** Add a precise definition, an example and a limitation.
+- **Least Privilege:** Add a precise definition, an example and a limitation.
+- **Logging:** Add a precise definition, an example and a limitation.
+- **Logits:** Add a precise definition, an example and a limitation.
+- **Max Output Tokens:** Add a precise definition, an example and a limitation.
+- **Maximum Iterations:** Add a precise definition, an example and a limitation.
+- **Memory:** Add a precise definition, an example and a limitation.
+- **Metadata:** Add a precise definition, an example and a limitation.
+- **Metadata Filter:** Add a precise definition, an example and a limitation.
+- **Metric:** Add a precise definition, an example and a limitation.
+- **Mock:** Add a precise definition, an example and a limitation.
+- **Model Adapter:** Add a precise definition, an example and a limitation.
+- **Model Card:** Add a precise definition, an example and a limitation.
+- **Multimodal:** Add a precise definition, an example and a limitation.
+- **Ndcg:** Add a precise definition, an example and a limitation.
+- **Nearest Neighbor:** Add a precise definition, an example and a limitation.
+- **Normalization:** Add a precise definition, an example and a limitation.
+- **Observability:** Add a precise definition, an example and a limitation.
+- **Orchestration:** Add a precise definition, an example and a limitation.
+- **Output Contract:** Add a precise definition, an example and a limitation.
+- **Output Tokens:** Add a precise definition, an example and a limitation.
+- **Overlap:** Add a precise definition, an example and a limitation.
+- **P95:** Add a precise definition, an example and a limitation.
+- **Page Number:** Add a precise definition, an example and a limitation.
+- **Parallelism:** Add a precise definition, an example and a limitation.
+- **Parameters:** Add a precise definition, an example and a limitation.
+- **Parser:** Add a precise definition, an example and a limitation.
+- **Payload:** Add a precise definition, an example and a limitation.
+- **Plan:** Add a precise definition, an example and a limitation.
+- **Positional Information:** Add a precise definition, an example and a limitation.
+- **Precision:** Add a precise definition, an example and a limitation.
+- **Precision At K:** Add a precise definition, an example and a limitation.
+- **Pretraining:** Add a precise definition, an example and a limitation.
+- **Prompt Injection:** Add a precise definition, an example and a limitation.
+- **Prototype:** Add a precise definition, an example and a limitation.
+- **Provenance:** Add a precise definition, an example and a limitation.
+- **Provider Abstraction:** Add a precise definition, an example and a limitation.
+- **Queue:** Add a precise definition, an example and a limitation.
+- **Quota:** Add a precise definition, an example and a limitation.
+- **Ranking:** Add a precise definition, an example and a limitation.
+- **Rate Limit:** Add a precise definition, an example and a limitation.
+- **Recall:** Add a precise definition, an example and a limitation.
+- **Recall At K:** Add a precise definition, an example and a limitation.
+- **Regression:** Add a precise definition, an example and a limitation.
+- **Reliability:** Add a precise definition, an example and a limitation.
+- **Repair:** Add a precise definition, an example and a limitation.
+- **Repetition Penalty:** Add a precise definition, an example and a limitation.
+- **Reproducibility:** Add a precise definition, an example and a limitation.
+- **Request:** Add a precise definition, an example and a limitation.
+- **Required Field:** Add a precise definition, an example and a limitation.
+- **Requirements:** Add a precise definition, an example and a limitation.
+- **Residual Connection:** Add a precise definition, an example and a limitation.
+- **Response:** Add a precise definition, an example and a limitation.
+- **Retention:** Add a precise definition, an example and a limitation.
+- **Retrieval:** Add a precise definition, an example and a limitation.
+- **Retriever:** Add a precise definition, an example and a limitation.
+- **Retry:** Add a precise definition, an example and a limitation.
+- **Risk Review:** Add a precise definition, an example and a limitation.
+- **Role:** Add a precise definition, an example and a limitation.
+- **Rubric:** Add a precise definition, an example and a limitation.
+- **Sample Size:** Add a precise definition, an example and a limitation.
+- **Sampling:** Add a precise definition, an example and a limitation.
+- **Schema:** Add a precise definition, an example and a limitation.
+- **Scope:** Add a precise definition, an example and a limitation.
+- **Security Review:** Add a precise definition, an example and a limitation.
+- **Seed:** Add a precise definition, an example and a limitation.
+- **Self-Attention:** Add a precise definition, an example and a limitation.
+- **Self-Check:** Add a precise definition, an example and a limitation.
+- **Semantic Similarity:** Add a precise definition, an example and a limitation.
+- **Session:** Add a precise definition, an example and a limitation.
+- **Side Effect:** Add a precise definition, an example and a limitation.
+- **Slot:** Add a precise definition, an example and a limitation.
+- **Source Conflict:** Add a precise definition, an example and a limitation.
+- **Source Coverage:** Add a precise definition, an example and a limitation.
+- **Span:** Add a precise definition, an example and a limitation.
+- **Special Token:** Add a precise definition, an example and a limitation.
+- **State:** Add a precise definition, an example and a limitation.
+- **State Machine:** Add a precise definition, an example and a limitation.
+- **Status Code:** Add a precise definition, an example and a limitation.
+- **Stop Sequence:** Add a precise definition, an example and a limitation.
+- **Streaming:** Add a precise definition, an example and a limitation.
+- **Strict Output:** Add a precise definition, an example and a limitation.
+- **Structured Log:** Add a precise definition, an example and a limitation.
+- **Subword:** Add a precise definition, an example and a limitation.
+- **Summarization:** Add a precise definition, an example and a limitation.
+- **Summary:** Add a precise definition, an example and a limitation.
+- **System Instruction:** Add a precise definition, an example and a limitation.
+- **System Message:** Add a precise definition, an example and a limitation.
+- **Technical Presentation:** Add a precise definition, an example and a limitation.
+- **Temperature:** Add a precise definition, an example and a limitation.
+- **Template:** Add a precise definition, an example and a limitation.
+- **Test Case:** Add a precise definition, an example and a limitation.
+- **Throughput:** Add a precise definition, an example and a limitation.
+- **Time To First Token:** Add a precise definition, an example and a limitation.
+- **Timeout:** Add a precise definition, an example and a limitation.
+- **Token:** Add a precise definition, an example and a limitation.
+- **Token Id:** Add a precise definition, an example and a limitation.
+- **Token Count:** Add a precise definition, an example and a limitation.
+- **Token Pricing:** Add a precise definition, an example and a limitation.
+- **Tokenization:** Add a precise definition, an example and a limitation.
+- **Tokens Per Second:** Add a precise definition, an example and a limitation.
+- **Tool:** Add a precise definition, an example and a limitation.
+- **Tool Call:** Add a precise definition, an example and a limitation.
+- **Tool Layer:** Add a precise definition, an example and a limitation.
+- **Tool Loop:** Add a precise definition, an example and a limitation.
+- **Tool Result:** Add a precise definition, an example and a limitation.
+- **Tool Use:** Add a precise definition, an example and a limitation.
+- **Top-K:** Add a precise definition, an example and a limitation.
+- **Top-P:** Add a precise definition, an example and a limitation.
+- **Trace:** Add a precise definition, an example and a limitation.
+- **Training:** Add a precise definition, an example and a limitation.
+- **Transformer:** Add a precise definition, an example and a limitation.
+- **Truncation:** Add a precise definition, an example and a limitation.
+- **Turn:** Add a precise definition, an example and a limitation.
+- **Type Validation:** Add a precise definition, an example and a limitation.
+- **Uncertainty:** Add a precise definition, an example and a limitation.
+- **Unknown Token:** Add a precise definition, an example and a limitation.
+- **Usage Record:** Add a precise definition, an example and a limitation.
+- **User Intent:** Add a precise definition, an example and a limitation.
+- **User Message:** Add a precise definition, an example and a limitation.
+- **User Request:** Add a precise definition, an example and a limitation.
+- **Validation:** Add a precise definition, an example and a limitation.
+- **Validation Error:** Add a precise definition, an example and a limitation.
+- **Variance:** Add a precise definition, an example and a limitation.
+- **Vector:** Add a precise definition, an example and a limitation.
+- **Vector Index:** Add a precise definition, an example and a limitation.
+- **Vector Space:** Add a precise definition, an example and a limitation.
+- **Verification:** Add a precise definition, an example and a limitation.
+- **Vocabulary:** Add a precise definition, an example and a limitation.
+- **Workflow:** Add a precise definition, an example and a limitation.
+- **Zero-Shot:** Add a precise definition, an example and a limitation.
