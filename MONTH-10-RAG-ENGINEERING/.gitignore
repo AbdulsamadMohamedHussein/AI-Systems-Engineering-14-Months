@@ -1,0 +1,13 @@
+﻿.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+local_vector_store/
+vector_store/
+chroma_db/
+.cache/
+*.sqlite
+*.db
+outputs/
+tmp/

@@ -1,0 +1,21 @@
+﻿# RAG Capstone Submission Checklist
+
+- [ ] Problem statement and users documented.
+- [ ] Data permissions and privacy reviewed.
+- [ ] Source IDs and provenance preserved.
+- [ ] Extraction failures detected.
+- [ ] Chunking strategy justified.
+- [ ] Metadata validated.
+- [ ] Embedding model and version recorded.
+- [ ] Retrieval baseline implemented.
+- [ ] Evaluation dataset created.
+- [ ] Top-k and filters documented.
+- [ ] Context budget handled.
+- [ ] Citations and insufficient-evidence behaviour tested.
+- [ ] Retrieval metrics reported.
+- [ ] Answer quality reviewed.
+- [ ] Failure cases documented.
+- [ ] Latency and cost measured or estimated.
+- [ ] Logs avoid secrets and unnecessary personal data.
+- [ ] Tests and setup instructions included.
+- [ ] Architecture, limitations and future work documented.
