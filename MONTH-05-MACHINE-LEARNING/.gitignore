@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+04-PYTHON-CODE/outputs/*.joblib
+04-PYTHON-CODE/outputs/*.pkl

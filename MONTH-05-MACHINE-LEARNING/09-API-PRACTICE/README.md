@@ -1,0 +1,2 @@
+# ML API Practice
+A future inference API should load a versioned complete pipeline, validate JSON input, reject invalid fields, return predictions with model-version metadata, avoid exposing secrets, log minimal operational metadata and provide health checks. Review authentication, rate limits and privacy before exposing an endpoint.

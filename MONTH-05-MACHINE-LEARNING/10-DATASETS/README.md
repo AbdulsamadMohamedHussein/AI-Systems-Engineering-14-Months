@@ -1,0 +1,2 @@
+# Dataset Register
+Starter labs use synthetic datasets generated locally by scikit-learn. For real datasets record source, licence, collection date, observation unit, feature definitions, target, missingness, sensitive data, split rationale and transformations. Never commit private or identifying data to a public repository.

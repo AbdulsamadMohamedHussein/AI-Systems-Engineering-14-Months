@@ -1,0 +1,2 @@
+# Word and PDF Materials
+Reserved for export-ready study guides, formula sheets, project reports and printable checklists. Suggested exports: ML Foundations, Regression and Classification Metrics, Model Evaluation, Unsupervised Learning, Responsible ML and Deployment.
