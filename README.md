@@ -109,7 +109,7 @@ Eight stages, fourteen months, one direction: from first principles to a deploye
 
 | Stage | Months | Focus | Main Outcome | Status |
 |:---:|:---:|---|---|:---:|
-| 01 | 01–02 | Programming Foundations | Professional Python and software engineering | ![](https://img.shields.io/badge/DONE-16A34A?style=flat-square) |
+| 01 | 01–02 | Programming Foundations | Professional Python and software engineering | ![](https://img.shields.io/badge/ACTIVE-2563EB?style=flat-square) |
 | 02 | 03–04 | Mathematics and Data | Mathematical fluency and data engineering | ![](https://img.shields.io/badge/NEXT-F59E0B?style=flat-square) |
 | 03 | 05–06 | Machine Learning | Train, evaluate and compare models | ![](https://img.shields.io/badge/ACTIVE-2563EB?style=flat-square) |
 | 04 | 07–08 | Deep Learning | Neural networks and transformers | ![](https://img.shields.io/badge/ACTIVE-2563EB?style=flat-square) |
