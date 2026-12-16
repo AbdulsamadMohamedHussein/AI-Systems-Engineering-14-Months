@@ -1,3 +1,173 @@
-﻿# MONTH-02-SOFTWARE-ENGINEERING
+<div align="center">
 
-Learning objectives, theory, exercises, projects and assessments.
+# MONTH 02 — SOFTWARE ENGINEERING
+
+<img src="https://img.shields.io/badge/MONTH-02-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DAYS-30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FOCUS-GIT_%C2%B7_TESTING_%C2%B7_DESIGN-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/STAGE-1_OF_8-0F172A?style=for-the-badge" />
+
+### From code that works to code others can trust.
+
+</div>
+
+---
+
+## Purpose
+
+Month 01 taught Python well enough to build a working service.
+
+Month 02 teaches the engineering discipline around it:
+
+- Version control that produces readable history.
+- Tests that make refactoring safe.
+- Design that survives change.
+- Documentation that onboards a stranger.
+- Linux and tooling that make work reproducible.
+- SQL deep enough to trust the data layer.
+
+Everything here is applied to one real project that grows every week:
+the **Study Tracker** service from the Month 01 capstone.
+
+---
+
+## Month at a glance
+
+| Week | Days | Focus | Capstone milestone |
+|---|---|---|---|
+| 1 | 01–06 | Version control and collaboration | PR-driven repo with CI on every push |
+| 2 | 07–12 | Clean code and design | Single file split into a package |
+| 3 | 13–18 | Testing strategy | pytest suite with coverage gate |
+| 4 | 19–24 | Documentation, Linux, tooling | README, ADRs, Dockerfile, Makefile |
+| 5 | 25–30 | SQL depth and release | Migrations and tagged `v1.0.0` |
+
+---
+
+## Curriculum
+
+### Week 1 — Version Control and Collaboration
+
+| Day | Lesson | Deliverable |
+|---|---|---|
+| 01 | The Git mental model: blobs, trees, commits, refs, HEAD, index | A repository built by hand, inspected with plumbing commands |
+| 02 | Commit hygiene: atomic commits and conventional messages | Commit linter and a rewritten history |
+| 03 | Branching: merge versus rebase, conflict resolution | A feature branch resolved both ways |
+| 04 | Undoing safely: `restore`, `revert`, `reset`, `reflog` | Recovery of a lost commit |
+| 05 | Pull requests and code review | PR template, review checklist, CODEOWNERS |
+| 06 | CI with GitHub Actions | Lint and test matrix, caching, status badge |
+
+### Week 2 — Clean Code and Design
+
+| Day | Lesson | Deliverable |
+|---|---|---|
+| 07 | Naming and readability | Rename pass over real capstone code |
+| 08 | Function design: size, cohesion, arguments | Three bloated functions refactored |
+| 09 | Error handling at boundaries | Exception taxonomy, fail-fast rules |
+| 10 | Refactoring I: code smells, extract, inline, move | Before/after refactor with tests held green |
+| 11 | Refactoring II: SOLID applied | Repository, service and strategy revisited |
+| 12 | Static analysis: ruff, mypy, pre-commit | Clean run with gates configured |
+
+### Week 3 — Testing Strategy
+
+| Day | Lesson | Deliverable |
+|---|---|---|
+| 13 | pytest from unittest | Five Month 01 tests ported |
+| 14 | Fixtures and parametrize | `tmp_path`, factory fixtures, scopes |
+| 15 | Test doubles: fakes, mocks, DI, monkeypatch | Mock replaced by a fake repository |
+| 16 | Integration and API testing | Isolated test database with rollback |
+| 17 | Coverage that means something | Branch coverage and a property-based test |
+| 18 | TDD and CI gates | Red-green-refactor session, flaky-test policy |
+
+### Week 4 — Documentation, Linux and Tooling
+
+| Day | Lesson | Deliverable |
+|---|---|---|
+| 19 | READMEs that work (Diataxis) | Full README with quickstart |
+| 20 | ADRs, OpenAPI, docstrings | Three ADRs and a generated API spec |
+| 21 | Linux I: files, permissions, pipes, processes | Shell drills and signal handling |
+| 22 | Linux II: shell scripting, env, cron, SSH | Deployment-style script with exit codes |
+| 23 | Reproducible environments: venv, uv, Docker | Working multi-stage Dockerfile |
+| 24 | Task automation: Makefile and hooks | `make test lint run` |
+
+### Week 5 — SQL Depth and Release
+
+| Day | Lesson | Deliverable |
+|---|---|---|
+| 25 | Relational design and normalisation | ER model and schema review |
+| 26 | Advanced SQL: CTEs and window functions | Streak and rolling-average queries |
+| 27 | Transactions, isolation and locking | Concurrency demonstration |
+| 28 | Performance: plans, indexes, N+1 | Measured optimisation of a slow endpoint |
+| 29 | Migrations | Versioned migration system with rollback |
+| 30 | Release v1.0.0 and final assessment | Tagged release, changelog, rubric |
+
+---
+
+## Repository layout
+
+```text
+MONTH-02-SOFTWARE-ENGINEERING/
+├── README.md                  This file
+├── 01-LESSONS/                lesson_01.md ... lesson_30.md
+├── 02-PYTHON-CODE/            lesson_01.py ... lesson_30.py
+├── 03-CAPSTONE/               The evolving Study Tracker project
+│   ├── study_tracker/         api, service, repository, cli, config
+│   ├── tests/                 pytest suite
+│   └── docs/adr/              Architecture decision records
+├── 04-ASSESSMENTS/            Weekly checks and the final assessment
+└── 05-REFERENCE/              Git, SQL and review cheat sheets
+```
+
+---
+
+## Tooling
+
+| Tool | Purpose |
+|---|---|
+| `pytest`, `pytest-cov` | Test runner and coverage |
+| `ruff` | Linting and formatting |
+| `mypy` | Static type checking |
+| `pre-commit` | Git hook automation |
+| `uv` (or `venv`) | Dependency and environment management |
+| `Docker` | Reproducible runtime |
+| `make` | Task runner |
+| `hypothesis` | Property-based testing (introduction) |
+
+---
+
+## Definition of done, per day
+
+1. `lesson_NN.md` written in the standard lesson format.
+2. Runnable `lesson_NN.py` or `test_*.py`, executed with exit code 0.
+3. Files committed and pushed.
+4. Completion checklist in the lesson ticked.
+5. One sentence added to the daily learning log.
+
+---
+
+## Prerequisites
+
+- Month 01 complete, including the capstone.
+- Git 2.28 or newer (`git --version`).
+- Python 3.10 or newer.
+- A GitHub account with this repository cloned locally.
+
+---
+
+## Progress
+
+| Week | Status |
+|---|---|
+| 1 — Version control | In progress |
+| 2 — Clean code | Planned |
+| 3 — Testing | Planned |
+| 4 — Docs, Linux, tooling | Planned |
+| 5 — SQL and release | Planned |
+
+---
+
+<div align="center">
+
+*Month 01 proved you can build it.
+Month 02 proves you can be trusted with it.*
+
+</div>
