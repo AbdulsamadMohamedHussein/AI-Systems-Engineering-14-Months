@@ -1,13 +1,31 @@
 <div align="center">
 
+<img src="https://img.shields.io/badge/AI_SYSTEMS_ENGINEERING-14_MONTH_PROGRAMME-0F172A?style=for-the-badge" />
+
 # MONTH 02 — SOFTWARE ENGINEERING
 
 <img src="https://img.shields.io/badge/MONTH-02-2563EB?style=for-the-badge" />
 <img src="https://img.shields.io/badge/DAYS-30-16A34A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FOCUS-GIT_%C2%B7_TESTING_%C2%B7_DESIGN-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/WEEKS-05-8B5CF6?style=for-the-badge" />
 <img src="https://img.shields.io/badge/STAGE-1_OF_8-0F172A?style=for-the-badge" />
 
+<br>
+
+<img src="https://img.shields.io/badge/Git-2.45-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-CI-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-Runtime-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-Data-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-Tooling-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+
 ### From code that works to code others can trust.
+
+**14-MONTH PROFESSIONAL AI SYSTEMS ENGINEERING PROGRAMME**
+
+VERSION CONTROL · CLEAN CODE · TESTING · DOCUMENTATION · SQL
+
+*Month 01 taught you to build it.
+Month 02 proves you can be trusted with it.*
 
 </div>
 
@@ -45,6 +63,11 @@ the **Study Tracker** service from the Month 01 capstone.
 
 ## Curriculum
 
+<div align="center">
+<img src="https://img.shields.io/badge/WEEK_01-VERSION_CONTROL_%26_COLLABORATION-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DAYS-01--06-16A34A?style=for-the-badge" />
+</div>
+
 ### Week 1 — Version Control and Collaboration
 
 | Day | Lesson | Deliverable |
@@ -55,6 +78,11 @@ the **Study Tracker** service from the Month 01 capstone.
 | 04 | Undoing safely: `restore`, `revert`, `reset`, `reflog` | Recovery of a lost commit |
 | 05 | Pull requests and code review | PR template, review checklist, CODEOWNERS |
 | 06 | CI with GitHub Actions | Lint and test matrix, caching, status badge |
+
+<div align="center">
+<img src="https://img.shields.io/badge/WEEK_02-CLEAN_CODE_%26_DESIGN-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DAYS-07--12-16A34A?style=for-the-badge" />
+</div>
 
 ### Week 2 — Clean Code and Design
 
@@ -67,6 +95,11 @@ the **Study Tracker** service from the Month 01 capstone.
 | 11 | Refactoring II: SOLID applied | Repository, service and strategy revisited |
 | 12 | Static analysis: ruff, mypy, pre-commit | Clean run with gates configured |
 
+<div align="center">
+<img src="https://img.shields.io/badge/WEEK_03-TESTING_STRATEGY-0A9EDC?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DAYS-13--18-16A34A?style=for-the-badge" />
+</div>
+
 ### Week 3 — Testing Strategy
 
 | Day | Lesson | Deliverable |
@@ -78,6 +111,11 @@ the **Study Tracker** service from the Month 01 capstone.
 | 17 | Coverage that means something | Branch coverage and a property-based test |
 | 18 | TDD and CI gates | Red-green-refactor session, flaky-test policy |
 
+<div align="center">
+<img src="https://img.shields.io/badge/WEEK_04-DOCS_%C2%B7_LINUX_%C2%B7_TOOLING-F59E0B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DAYS-19--24-16A34A?style=for-the-badge" />
+</div>
+
 ### Week 4 — Documentation, Linux and Tooling
 
 | Day | Lesson | Deliverable |
@@ -88,6 +126,11 @@ the **Study Tracker** service from the Month 01 capstone.
 | 22 | Linux II: shell scripting, env, cron, SSH | Deployment-style script with exit codes |
 | 23 | Reproducible environments: venv, uv, Docker | Working multi-stage Dockerfile |
 | 24 | Task automation: Makefile and hooks | `make test lint run` |
+
+<div align="center">
+<img src="https://img.shields.io/badge/WEEK_05-SQL_DEPTH_%26_RELEASE-003B57?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DAYS-25--30-16A34A?style=for-the-badge" />
+</div>
 
 ### Week 5 — SQL Depth and Release
 
@@ -152,6 +195,10 @@ MONTH-02-SOFTWARE-ENGINEERING/
 - A GitHub account with this repository cloned locally.
 
 ---
+
+<div align="center">
+<img src="https://img.shields.io/badge/PROGRESS-DAY_02_OF_30-16A34A?style=for-the-badge" />
+</div>
 
 ## Progress
 
