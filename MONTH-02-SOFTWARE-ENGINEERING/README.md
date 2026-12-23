@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_07_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_08_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
