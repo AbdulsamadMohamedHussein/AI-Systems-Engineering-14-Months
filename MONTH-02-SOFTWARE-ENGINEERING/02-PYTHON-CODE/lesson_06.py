@@ -128,7 +128,7 @@ def validate(workflow: dict = WORKFLOW) -> list[str]:
     if "permissions" not in workflow:
         problems.append("workflow does not declare permissions (least privilege)")
     if not workflow.get("jobs"):
-        return problems + ["workflow has no jobs"]
+        return [*problems, "workflow has no jobs"]
 
     for job_name, job in workflow["jobs"].items():
         if "runs-on" not in job:
@@ -212,7 +212,11 @@ def run_pipeline(repo: Path, base: str, lesson_files: list[Path], title: str) ->
 
 def build_repo(root: Path, presentable: bool) -> None:
     root.mkdir(parents=True, exist_ok=True)
-    run = lambda *args: subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, check=True)
+    def run(*args):
+        return subprocess.run(
+            ["git", *args], cwd=root, capture_output=True, text=True, check=True
+        )
+
     run("init", "-b", "main")
     run("config", "user.name", "Lab User")
     run("config", "user.email", "lab@example.com")

@@ -69,7 +69,7 @@ def findings_for(tree: ast.AST, lines: list[str]) -> list[tuple[str, str, int, s
 
             if len(params) > MAX_PARAMS - 1:
                 defaults = node.args.defaults + [None] * (len(node.args.args) - len(node.args.defaults))
-                for arg, default in zip(node.args.args, defaults[-len(node.args.args):]):
+                for arg, default in zip(node.args.args, defaults[-len(node.args.args):], strict=True):
                     if isinstance(default, ast.Constant) and isinstance(default.value, bool):
                         findings.append(
                             ("C006", "warn", node.lineno, f"{node.name}() flag parameter {arg.arg!r} hides a second behaviour")
@@ -81,10 +81,14 @@ def findings_for(tree: ast.AST, lines: list[str]) -> list[tuple[str, str, int, s
         if isinstance(node, ast.ExceptHandler) and node.type is None:
             findings.append(("C007", "warn", node.lineno, "bare except swallows every error"))
 
-        if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)) and not isinstance(node.value, bool):
-            if node.value not in (0, 1, 2, -1):
-                if not isinstance(getattr(node, "parent", None), (ast.AnnAssign, ast.Assign)):
-                    findings.append(("C005", "warn", node.lineno, f"magic number {node.value}"))
+        if (
+            isinstance(node, ast.Constant)
+            and isinstance(node.value, (int, float))
+            and not isinstance(node.value, bool)
+            and node.value not in (0, 1, 2, -1)
+            and not isinstance(getattr(node, "parent", None), (ast.AnnAssign, ast.Assign))
+        ):
+            findings.append(("C005", "warn", node.lineno, f"magic number {node.value}"))
 
     findings.extend(duplicate_blocks(lines))
     return findings

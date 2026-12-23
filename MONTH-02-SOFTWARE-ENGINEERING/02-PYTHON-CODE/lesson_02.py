@@ -17,6 +17,7 @@ Exit codes
 
 from __future__ import annotations
 
+import contextlib
 import re
 import subprocess
 import sys
@@ -253,10 +254,8 @@ def install() -> int:
 
     hook_path = Path(hooks_dir) / "commit-msg"
     hook_path.write_text(HOOK, encoding="utf-8")
-    try:
+    with contextlib.suppress(OSError):
         hook_path.chmod(0o755)
-    except OSError:
-        pass
     print(f"PASS    hook installed at {hook_path}")
     return 0
 

@@ -19,6 +19,12 @@ jobs:
           python-version: '3.12'
       - name: Compile every lesson
         run: python -m compileall -q MONTH-02-SOFTWARE-ENGINEERING/02-PYTHON-CODE
+      - name: Day 12 ruff gate
+        run: |
+          python -m pip install --quiet ruff
+          python -m ruff check MONTH-02-SOFTWARE-ENGINEERING/02-PYTHON-CODE
+      - name: Day 12 config validation
+        run: python MONTH-02-SOFTWARE-ENGINEERING/02-PYTHON-CODE/lesson_12.py
       - name: Day 02 commit-message linter self-test
         run: python MONTH-02-SOFTWARE-ENGINEERING/02-PYTHON-CODE/lesson_02.py --self-test
       - name: Day 05 pull-request pre-flight

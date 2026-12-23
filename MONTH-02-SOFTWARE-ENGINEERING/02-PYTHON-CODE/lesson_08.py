@@ -54,7 +54,13 @@ def analyse_module(text: str) -> list[tuple[str, str, int, str]]:
                 ("S001", "warn", node.lineno, f"{node.name}() takes {len(positional)} positional parameters")
             )
 
-        defaults = list(zip(node.args.args[len(node.args.args) - len(node.args.defaults):], node.args.defaults))
+        defaults = list(
+            zip(
+                node.args.args[len(node.args.args) - len(node.args.defaults):],
+                node.args.defaults,
+                strict=True,
+            )
+        )
         for arg, default in defaults:
             if isinstance(default, ast.Constant) and isinstance(default.value, bool):
                 findings.append(("S003", "warn", node.lineno, f"{node.name}() flag parameter {arg.arg!r}"))

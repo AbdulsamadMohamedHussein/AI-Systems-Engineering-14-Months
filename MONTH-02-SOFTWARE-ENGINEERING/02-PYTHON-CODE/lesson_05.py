@@ -160,7 +160,11 @@ def report(findings: list[tuple[str, str, str]], facts: dict, title: str) -> boo
 # ---------------------------------------------------------------------------
 def build_demo(root: Path) -> None:
     root.mkdir(parents=True, exist_ok=True)
-    run = lambda *args: subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, check=True)
+    def run(*args):
+        return subprocess.run(
+            ["git", *args], cwd=root, capture_output=True, text=True, check=True
+        )
+
     run("init", "-b", "main")
     run("config", "user.name", "Lab User")
     run("config", "user.email", "lab@example.com")

@@ -208,7 +208,7 @@ def main(argv: list[str]) -> int:
     after_results = run_cases(after_module)
 
     failures = 0
-    for (name, expected), (_, actual) in zip(before_results, after_results):
+    for (name, expected), (_, actual) in zip(before_results, after_results, strict=False):
         same = expected == actual
         failures += 0 if same else 1
         print(f"  {'PASS' if same else 'FAIL'}  {name:<12} {actual}")

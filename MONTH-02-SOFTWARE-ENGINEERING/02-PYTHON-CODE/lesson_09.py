@@ -27,6 +27,7 @@ import sys
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 
+
 # ---------------------------------------------------------------------------
 # 1. the taxonomy: one root, four branches, no orphan exceptions
 # ---------------------------------------------------------------------------
@@ -198,15 +199,22 @@ def scan_source(text: str) -> list[tuple[str, int, str]]:
         if isinstance(node, ast.ExceptHandler):
             if node.type is None:
                 findings.append(("E001", node.lineno, "bare except catches everything, including Ctrl-C"))
-            elif isinstance(node.type, ast.Name) and node.type.id == "Exception":
-                if not node.body or all(isinstance(stmt, ast.Pass) for stmt in node.body):
-                    findings.append(("E002", node.lineno, "swallows Exception with pass"))
+            elif (
+                isinstance(node.type, ast.Name)
+                and node.type.id == "Exception"
+                and (not node.body or all(isinstance(stmt, ast.Pass) for stmt in node.body))
+            ):
+                findings.append(("E002", node.lineno, "swallows Exception with pass"))
             if not node.body:
                 findings.append(("E003", node.lineno, "empty except block"))
 
-        if isinstance(node, ast.Raise) and isinstance(node.exc, ast.Call):
-            if isinstance(node.exc.func, ast.Name) and node.exc.func.id == "Exception":
-                findings.append(("E004", node.lineno, "raises bare Exception; raise a named type"))
+        if (
+            isinstance(node, ast.Raise)
+            and isinstance(node.exc, ast.Call)
+            and isinstance(node.exc.func, ast.Name)
+            and node.exc.func.id == "Exception"
+        ):
+            findings.append(("E004", node.lineno, "raises bare Exception; raise a named type"))
 
     return findings
 
