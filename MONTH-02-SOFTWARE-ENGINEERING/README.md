@@ -108,7 +108,7 @@ the **Study Tracker** service from the Month 01 capstone.
 | 14 | Test design: partitions, boundaries, tables, properties | Four suites run against five planted defects |
 | 15 | Test doubles: fakes, mocks, DI, monkeypatch | Mock replaced by a fake repository |
 | 16 | Integration and API testing | Isolated test database with rollback |
-| 17 | Coverage that means something | Branch coverage and a property-based test |
+| 17 | Coverage that means something | Hand-built line and branch coverage, compared with mutation kills |
 | 18 | TDD and CI gates | Red-green-refactor session, flaky-test policy |
 
 <div align="center">
@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_16_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_17_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
