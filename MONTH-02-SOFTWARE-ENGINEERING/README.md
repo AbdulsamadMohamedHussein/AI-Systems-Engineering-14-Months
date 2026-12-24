@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_17_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_18_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
@@ -206,7 +206,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 |---|---|
 | 1 — Version control | Complete |
 | 2 — Clean code | Complete |
-| 3 — Testing | In progress |
+| 3 — Testing | Complete |
 | 4 — Docs, Linux, tooling | Planned |
 | 5 — SQL and release | Planned |
 
