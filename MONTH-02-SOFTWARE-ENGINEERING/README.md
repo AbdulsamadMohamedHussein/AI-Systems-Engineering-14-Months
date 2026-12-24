@@ -104,7 +104,7 @@ the **Study Tracker** service from the Month 01 capstone.
 
 | Day | Lesson | Deliverable |
 |---|---|---|
-| 13 | pytest from unittest | Five Month 01 tests ported |
+| 13 | Testing strategy: unit, integration, contract, e2e | A four-level suite with a measured test pyramid |
 | 14 | Fixtures and parametrize | `tmp_path`, factory fixtures, scopes |
 | 15 | Test doubles: fakes, mocks, DI, monkeypatch | Mock replaced by a fake repository |
 | 16 | Integration and API testing | Isolated test database with rollback |
