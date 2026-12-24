@@ -105,7 +105,7 @@ the **Study Tracker** service from the Month 01 capstone.
 | Day | Lesson | Deliverable |
 |---|---|---|
 | 13 | Testing strategy: unit, integration, contract, e2e | A four-level suite with a measured test pyramid |
-| 14 | Fixtures and parametrize | `tmp_path`, factory fixtures, scopes |
+| 14 | Test design: partitions, boundaries, tables, properties | Four suites run against five planted defects |
 | 15 | Test doubles: fakes, mocks, DI, monkeypatch | Mock replaced by a fake repository |
 | 16 | Integration and API testing | Isolated test database with rollback |
 | 17 | Coverage that means something | Branch coverage and a property-based test |
@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_13_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_14_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
