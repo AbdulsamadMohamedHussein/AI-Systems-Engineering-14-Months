@@ -122,7 +122,7 @@ the **Study Tracker** service from the Month 01 capstone.
 |---|---|---|
 | 19 | READMEs that work (Diátaxis) | Four quadrants, an executed quickstart, link checking |
 | 20 | ADRs, OpenAPI, docstrings | Validated ADR set, generated index, spec-versus-routes drift |
-| 21 | Linux I: files, permissions, pipes, processes | Shell drills and signal handling |
+| 21 | Linux I: files, permissions, pipes, processes | Mode and umask model, real pipes, kill versus protocol |
 | 22 | Linux II: shell scripting, env, cron, SSH | Deployment-style script with exit codes |
 | 23 | Reproducible environments: venv, uv, Docker | Working multi-stage Dockerfile |
 | 24 | Task automation: Makefile and hooks | `make test lint run` |
@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_20_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_21_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
