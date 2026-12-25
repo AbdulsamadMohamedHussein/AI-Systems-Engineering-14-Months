@@ -120,8 +120,8 @@ the **Study Tracker** service from the Month 01 capstone.
 
 | Day | Lesson | Deliverable |
 |---|---|---|
-| 19 | READMEs that work (Diataxis) | Full README with quickstart |
-| 20 | ADRs, OpenAPI, docstrings | Three ADRs and a generated API spec |
+| 19 | READMEs that work (Diátaxis) | Four quadrants, an executed quickstart, link checking |
+| 20 | ADRs, OpenAPI, docstrings | Validated ADR set, generated index, spec-versus-routes drift |
 | 21 | Linux I: files, permissions, pipes, processes | Shell drills and signal handling |
 | 22 | Linux II: shell scripting, env, cron, SSH | Deployment-style script with exit codes |
 | 23 | Reproducible environments: venv, uv, Docker | Working multi-stage Dockerfile |
@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_18_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_20_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
@@ -207,7 +207,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 | 1 — Version control | Complete |
 | 2 — Clean code | Complete |
 | 3 — Testing | Complete |
-| 4 — Docs, Linux, tooling | Planned |
+| 4 — Docs, Linux, tooling | In progress |
 | 5 — SQL and release | Planned |
 
 ---
