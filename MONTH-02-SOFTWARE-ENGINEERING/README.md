@@ -124,7 +124,7 @@ the **Study Tracker** service from the Month 01 capstone.
 | 20 | ADRs, OpenAPI, docstrings | Validated ADR set, generated index, spec-versus-routes drift |
 | 21 | Linux I: files, permissions, pipes, processes | Mode and umask model, real pipes, kill versus protocol |
 | 22 | Linux II: shell scripting, env, cron, SSH | Real deploy script, exit-code contract, atomic lock, cron and ssh linters |
-| 23 | Reproducible environments: venv, uv, Docker | Working multi-stage Dockerfile |
+| 23 | Reproducible environments: venv, uv, Docker | Real venv, lock drift check, Dockerfile lint, layer-cache model |
 | 24 | Task automation: Makefile and hooks | `make test lint run` |
 
 <div align="center">
@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_22_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_23_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
