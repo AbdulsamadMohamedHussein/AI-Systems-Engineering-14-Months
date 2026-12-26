@@ -138,7 +138,7 @@ the **Study Tracker** service from the Month 01 capstone.
 |---|---|---|
 | 25 | Relational design and normalisation | Wide table's six anomalies measured, normalised schema with enforced constraints |
 | 26 | Advanced SQL: CTEs and window functions | Streaks, running totals, rank tie behaviour, calendar gaps |
-| 27 | Transactions, isolation and locking | Concurrency demonstration |
+| 27 | Transactions, isolation and locking | Lost update reproduced and fixed two ways, lock-failure demo |
 | 28 | Performance: plans, indexes, N+1 | Measured optimisation of a slow endpoint |
 | 29 | Migrations | Versioned migration system with rollback |
 | 30 | Release v1.0.0 and final assessment | Tagged release, changelog, rubric |
@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_26_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_27_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
