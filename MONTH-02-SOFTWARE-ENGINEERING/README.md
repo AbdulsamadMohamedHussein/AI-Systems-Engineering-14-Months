@@ -125,7 +125,7 @@ the **Study Tracker** service from the Month 01 capstone.
 | 21 | Linux I: files, permissions, pipes, processes | Mode and umask model, real pipes, kill versus protocol |
 | 22 | Linux II: shell scripting, env, cron, SSH | Real deploy script, exit-code contract, atomic lock, cron and ssh linters |
 | 23 | Reproducible environments: venv, uv, Docker | Real venv, lock drift check, Dockerfile lint, layer-cache model |
-| 24 | Task automation: Makefile and hooks | `make test lint run` |
+| 24 | Task automation: Makefile and hooks | Parsed make graph, three builds, pre-commit policy |
 
 <div align="center">
 <img src="https://img.shields.io/badge/WEEK_05-SQL_DEPTH_%26_RELEASE-003B57?style=for-the-badge" />
@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_23_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_24_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
@@ -207,7 +207,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 | 1 — Version control | Complete |
 | 2 — Clean code | Complete |
 | 3 — Testing | Complete |
-| 4 — Docs, Linux, tooling | In progress |
+| 4 — Docs, Linux, tooling | Complete |
 | 5 — SQL and release | Planned |
 
 ---
