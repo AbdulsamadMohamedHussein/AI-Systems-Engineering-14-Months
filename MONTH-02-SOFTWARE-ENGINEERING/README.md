@@ -136,7 +136,7 @@ the **Study Tracker** service from the Month 01 capstone.
 
 | Day | Lesson | Deliverable |
 |---|---|---|
-| 25 | Relational design and normalisation | ER model and schema review |
+| 25 | Relational design and normalisation | Wide table's six anomalies measured, normalised schema with enforced constraints |
 | 26 | Advanced SQL: CTEs and window functions | Streak and rolling-average queries |
 | 27 | Transactions, isolation and locking | Concurrency demonstration |
 | 28 | Performance: plans, indexes, N+1 | Measured optimisation of a slow endpoint |
@@ -197,7 +197,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_24_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_25_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
@@ -208,7 +208,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 | 2 — Clean code | Complete |
 | 3 — Testing | Complete |
 | 4 — Docs, Linux, tooling | Complete |
-| 5 — SQL and release | Planned |
+| 5 — SQL and release | In progress |
 
 ---
 
