@@ -29,6 +29,8 @@ jobs:
         run: python MONTH-02-SOFTWARE-ENGINEERING/02-PYTHON-CODE/lesson_02.py --self-test
       - name: Day 05 pull-request pre-flight
         run: python MONTH-02-SOFTWARE-ENGINEERING/02-PYTHON-CODE/lesson_05.py
+      - name: Day 30 release manifest
+        run: python MONTH-02-SOFTWARE-ENGINEERING/02-PYTHON-CODE/lesson_30.py --quick
   commit-hygiene:
     runs-on: ubuntu-latest
     if: github.event_name == 'pull_request'

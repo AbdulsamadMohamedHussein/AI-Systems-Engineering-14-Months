@@ -141,7 +141,7 @@ the **Study Tracker** service from the Month 01 capstone.
 | 27 | Transactions, isolation and locking | Lost update reproduced and fixed two ways, lock-failure demo |
 | 28 | Performance: plans, indexes, N+1 | 279x index, 12.8x N+1 fix, 1551x batch transaction, 4.91x index cost |
 | 29 | Migrations | Runner with checksums, batched backfill, SQLite rebuild |
-| 30 | Release v1.0.0 and final assessment | Tagged release, changelog, rubric |
+| 30 | Release v1.0.0 and final assessment | Release audit, changelog from history, tagged `v1.0.0` |
 
 ---
 
@@ -197,7 +197,8 @@ MONTH-02-SOFTWARE-ENGINEERING/
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_29_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_30_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RELEASE-v1.0.0-0F172A?style=for-the-badge" />
 </div>
 
 ## Progress
@@ -208,7 +209,7 @@ MONTH-02-SOFTWARE-ENGINEERING/
 | 2 — Clean code | Complete |
 | 3 — Testing | Complete |
 | 4 — Docs, Linux, tooling | Complete |
-| 5 — SQL and release | In progress |
+| 5 — SQL and release | Complete |
 
 ---
 
