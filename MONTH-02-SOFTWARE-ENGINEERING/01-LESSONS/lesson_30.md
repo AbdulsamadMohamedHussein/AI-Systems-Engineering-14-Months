@@ -736,10 +736,10 @@ write down what the month did not cover
 
 # 31. WHAT COMES NEXT
 
-**Month 03 — Data and Machine Learning Engineering.**
-Month 01 taught building; Month 02 taught being trusted with the code. Month 03 turns the Data
-Engineering month into something that survives contact with real data: pipelines, schemas at scale,
-and the evaluation discipline that separates a demo from a system.
+**Month 03 — Mathematics.**
+Month 01 taught building; Month 02 taught being trusted with the code. Month 03 explains why any of
+it works: linear algebra, calculus and optimisation, probability — written from scratch in pure
+Python, with the same rule as this month: every claim is a script that checks itself.
 
 The habits carry over unchanged: every claim gets a script, every script asserts itself, every
 number in the notes is measured.
