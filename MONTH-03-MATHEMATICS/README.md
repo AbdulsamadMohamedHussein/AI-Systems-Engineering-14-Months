@@ -74,7 +74,7 @@ differentiation, and a statistics module, all in pure Python, all tested.
 | Day | Lesson | Deliverable |
 |---|---|---|
 | 01 | Vectors, norms, dot product, cosine similarity | Vector toolkit; the magnitude-versus-direction trap |
-| 02 | Matrices as transformations | Matrix–vector product, composition, rotation and scaling |
+| 02 | Matrices as transformations | Product two ways, four transforms, order sensitivity, homogeneous translation |
 | 03 | Matrix multiplication, transpose, inverse | Inverse by elimination; why it is rarely the answer |
 | 04 | Span, basis, independence, rank | Rank by elimination on real data matrices |
 | 05 | Systems of equations, Gaussian elimination | Solver with pivoting and a singularity guard |
@@ -193,7 +193,7 @@ the thing by hand and can predict what they will return.
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_01_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_02_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
