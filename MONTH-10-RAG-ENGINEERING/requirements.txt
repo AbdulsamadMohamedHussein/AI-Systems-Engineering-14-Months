@@ -1,7 +1,0 @@
-﻿numpy
-pandas
-matplotlib
-scikit-learn
-pytest
-python-dotenv
-pydantic

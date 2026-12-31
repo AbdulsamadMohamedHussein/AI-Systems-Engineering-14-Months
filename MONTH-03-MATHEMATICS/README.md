@@ -77,7 +77,7 @@ differentiation, and a statistics module, all in pure Python, all tested.
 | 02 | Matrices as transformations | Product two ways, four transforms, order sensitivity, homogeneous translation |
 | 03 | Matrix multiplication, transpose, inverse | Inverse by elimination, determinants, solve versus invert measured |
 | 04 | Span, basis, independence, rank | Rank and nullspace by elimination, redundancy with coefficients |
-| 05 | Systems of equations, Gaussian elimination | Solver with pivoting and a singularity guard |
+| 05 | Systems of equations, Gaussian elimination | Hand-worked solver, LU with pivoting, what reuse buys (lesson only, no script — see §31) |
 | 06 | Projections and least squares | Line fitting as a projection, residual geometry |
 
 <div align="center">
@@ -193,7 +193,7 @@ the thing by hand and can predict what they will return.
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_04_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_05_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
