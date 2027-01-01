@@ -78,7 +78,7 @@ differentiation, and a statistics module, all in pure Python, all tested.
 | 03 | Matrix multiplication, transpose, inverse | Inverse by elimination, determinants, solve versus invert measured |
 | 04 | Span, basis, independence, rank | Rank and nullspace by elimination, redundancy with coefficients |
 | 05 | Systems of equations, Gaussian elimination | Hand-worked solver, LU with pivoting, what reuse buys (lesson only, no script — see §31) |
-| 06 | Projections and least squares | Line fitting as a projection, residual geometry |
+| 06 | Projections and least squares | Hand-worked fit, projection matrix, QR versus normal equations (lesson only, no script) |
 
 <div align="center">
 <img src="https://img.shields.io/badge/WEEK_02-LINEAR_ALGEBRA_II-7C3AED?style=for-the-badge" />
@@ -193,7 +193,7 @@ the thing by hand and can predict what they will return.
 ---
 
 <div align="center">
-<img src="https://img.shields.io/badge/PROGRESS-DAY_05_OF_30-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROGRESS-DAY_06_OF_30-16A34A?style=for-the-badge" />
 </div>
 
 ## Progress
